@@ -1,0 +1,46 @@
+{
+  "scope": "Renamed input directories and minimal file copies. No fitted model for untrained. Restricted files absent before inference. The test checks file dependencies within the copied working directory.",
+  "matched_company_folders": 180,
+  "arms": {
+    "full": {
+      "matches": 18,
+      "sha256": "2f6b28910d6981e70dfce9a04a0a28024594c52a90cc418978dae78551109703"
+    },
+    "off": {
+      "matches": 18,
+      "sha256": "c3210f45521c761238cded6611d2fe8115e71b335d8e54c45884ace78f1d6cb8"
+    },
+    "on": {
+      "matches": 18,
+      "sha256": "8af4dabdfca4857e50a65c8d876874406357460d2813bfa7428b84a40356968d"
+    },
+    "card_off": {
+      "matches": 18,
+      "sha256": "2f6b28910d6981e70dfce9a04a0a28024594c52a90cc418978dae78551109703"
+    },
+    "untrained": {
+      "matches": 18,
+      "sha256": "7d926847aaba10f5d0c0853476ea7550f40972c5a9b4625ca071f806dc521ac1"
+    },
+    "curve/n0": {
+      "matches": 18,
+      "sha256": "8af4dabdfca4857e50a65c8d876874406357460d2813bfa7428b84a40356968d"
+    },
+    "curve/n1": {
+      "matches": 18,
+      "sha256": "8af4dabdfca4857e50a65c8d876874406357460d2813bfa7428b84a40356968d"
+    },
+    "curve/n3": {
+      "matches": 18,
+      "sha256": "8af4dabdfca4857e50a65c8d876874406357460d2813bfa7428b84a40356968d"
+    },
+    "curve/n6": {
+      "matches": 18,
+      "sha256": "cccc44c52bfeb4cad7405ee086fc5c93b8b9c4cdc4f9b5b8259c1a4a29cc77a3"
+    },
+    "curve/n12": {
+      "matches": 18,
+      "sha256": "ebceb8c02190b5cd580022be94647ae1060478061a1e0adb9daee8e13fae1c76"
+    }
+  }
+}

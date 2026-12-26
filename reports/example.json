@@ -1,0 +1,82 @@
+{
+  "company": "D01",
+  "scenario": "new_terms",
+  "process": "Pension transfer (high value)",
+  "records": [
+    {
+      "src": "PR41-E1-01",
+      "entity": "E1",
+      "old": "Confirm the consent",
+      "name": "authenticate the authorisation form",
+      "log": "cross-check recorded permission",
+      "runs": 533
+    },
+    {
+      "src": "PR41-E2-01",
+      "entity": "E2",
+      "old": "consent: validate",
+      "name": "authorisation form: corroborate",
+      "log": "corroborate recorded permission",
+      "runs": 536
+    },
+    {
+      "src": "PR41-E3-01",
+      "entity": "E3",
+      "old": "Confirm each permission",
+      "name": "authenticate each assent",
+      "log": "inspect authorisation form",
+      "runs": 402
+    },
+    {
+      "src": "PR41-E5-01",
+      "entity": "E5",
+      "old": "signed authority: check",
+      "name": "recorded permission: cross-check",
+      "log": "authenticate authorisation form",
+      "runs": 427
+    }
+  ],
+  "approved_skills": [
+    "verification",
+    "verification",
+    "verification",
+    "verification",
+    "verification"
+  ],
+  "found": {
+    "second_original": 4,
+    "second_new": 0,
+    "third_new": 4
+  },
+  "mode": "augment",
+  "contract": {
+    "performer": "D2-R1",
+    "reviewer": "NONE",
+    "escalation": "D2-R5",
+    "autonomy": 1,
+    "triggers": [
+      "deadline_risk",
+      "sensitive_case"
+    ],
+    "limit": 0,
+    "skill": "verification",
+    "level": 2,
+    "evidence": "any"
+  },
+  "capsule": {
+    "agent": "A08",
+    "reads": [
+      "client_record"
+    ],
+    "capsule": [
+      "CX051",
+      "CX078"
+    ]
+  },
+  "verified": {
+    "group": true,
+    "mode": true,
+    "contract": true,
+    "capsule": true
+  }
+}

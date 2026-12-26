@@ -1,0 +1,8 @@
+{"rid":"RQ17","performers":["P0197","P0391","PX024"],"reviewer":null,"escalate":false,"consult":false,"upskill":[{"person":"P0391","skill":"reconciliation","weeks":8},{"person":"PX024","skill":"reconciliation","weeks":8}]}
+{"rid":"RQ21","performers":["P0227"],"reviewer":null,"escalate":false,"consult":false,"upskill":[]}
+{"rid":"RQ22","performers":["PX024"],"reviewer":null,"escalate":true,"consult":false,"upskill":[{"person":"PX024","skill":"calculation","weeks":8}]}
+{"rid":"RQ26","performers":["PX024"],"reviewer":null,"escalate":true,"consult":false,"upskill":[{"person":"PX024","skill":"scheduling","weeks":8}]}
+{"rid":"RQ31","performers":["P0020","P0126","P0250"],"reviewer":null,"escalate":false,"consult":false,"upskill":[{"person":"P0020","skill":"exception_handling","weeks":8},{"person":"P0126","skill":"exception_handling","weeks":8}]}
+{"rid":"RQ41","performers":["PX005"],"reviewer":"P0122","escalate":false,"consult":false,"upskill":[]}
+{"rid":"RQ42","performers":["P0020"],"reviewer":"P0126","escalate":false,"consult":false,"upskill":[{"person":"P0020","skill":"scheduling","weeks":8}]}
+{"rid":"RQ43","performers":["P0048","P0387","P0491"],"reviewer":"P0151","escalate":false,"consult":false,"upskill":[{"person":"P0387","skill":"scheduling","weeks":8}]}

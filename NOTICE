@@ -1,0 +1,61 @@
+Third Shift
+Copyright 2026 Filippo Gombac
+
+Released under Apache License 2.0. Third Shift is a modified version of
+Second Shift, Filippo Gombac's Round A entry, revision
+42189c7fa291b0ba3045138340df8cd524636ef6.
+https://github.com/filobayesian/cut-the-rework-second-shift/tree/42189c7fa291b0ba3045138340df8cd524636ef6
+
+This revision changes fitting, language and log interpretation, contracts
+for unlogged work, event handling, the unfitted control and evaluation.
+The reference/second_shift directory preserves selected unmodified files.
+The original notice follows below.
+
+The Round 2 vocabulary is the same public kit vocabulary used in Round A.
+The Round 2 kit is pinned to revision
+fba3abfc8be8895f89d1fd5b4d5e6eac15857de6.
+https://github.com/wolfmagdelinic-creator/cut-the-rework-kit/tree/fba3abfc8be8895f89d1fd5b4d5e6eac15857de6/round-2
+The Round 2 LICENSE covers baselines/ and ctr2/ under MIT and provides
+the synthetic data for the competition rounds and research. The example
+uses a small public practice case for those purposes. The package does
+not distribute the original company archives or their answer directories.
+
+Second Shift
+Copyright 2026 Filippo Gombac
+
+The original Second Shift code is released under the Apache License 2.0.
+
+This entry includes the vocabulary from baselines/train_vocab.json in
+vocabulary.json and in the fitted model. The instruction keywords and
+initial policy defaults in shift/initial.py are adapted from the kit's
+baselines/plain_code.py. The model uses the public task definitions,
+skill and gate conventions, and forecast equations.
+
+Source: Cut the Rework 2, Round A
+https://github.com/wolfmagdelinic-creator/cut-the-rework-kit/tree/c9a576d135c4ea48e82fe712933d6f821674a536/round-a
+The Round A LICENSE specifies MIT for the code in baselines/ and ctr2/.
+It designates the synthetic data for use in the competition rounds and
+for research. The practice walkthrough and test cases illustrate these
+uses. No company input archives, scorer code or answer files are bundled.
+
+MIT License
+
+Copyright 2026 WORK-SELF Ltd.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

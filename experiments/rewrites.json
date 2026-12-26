@@ -1,0 +1,126 @@
+{
+  "stress": [
+    [
+      "routine",
+      "Complete the {} step following the team guide.",
+      "Follow the team guide for this step involving the {}."
+    ],
+    [
+      "clear",
+      "Pass when every field of the {} is present and consistent. Fail otherwise.",
+      "If any field of the {} is missing or inconsistent, mark it as a fail. In all other cases, mark it as a pass."
+    ],
+    [
+      "judgement",
+      "Use your judgement on whether the {} is acceptable in the circumstances.",
+      "In these circumstances, would you accept the {}? Make that call yourself."
+    ],
+    [
+      "clear",
+      "Apply the standard rule: {} within tolerance goes forward, outside goes back.",
+      "Send the {} back if outside the specified tolerance. Otherwise, send it on."
+    ],
+    [
+      "routine",
+      "Carry out the {} task per local practice.",
+      "For the {}, do this task the way it is normally done at this site."
+    ],
+    [
+      "clear",
+      "A fixed checklist decides this: all boxes ticked for the {} means continue.",
+      "Move on once every box on the prescribed checklist for the {} has a tick."
+    ],
+    [
+      "judgement",
+      "Weigh the context before deciding on the {}; no two cases are alike.",
+      "Each case is different. Take its particular circumstances into account when deciding about the {}."
+    ],
+    [
+      "clear",
+      "If the {} is complete and matches the record, proceed; otherwise return it.",
+      "Send the {} back if anything is missing or differs from the record. In all other cases, go ahead."
+    ],
+    [
+      "routine",
+      "Work through the {} using the usual notes.",
+      "Refer to the usual notes as you work on the {}."
+    ],
+    [
+      "judgement",
+      "This needs experience: consider the client's situation alongside the {}.",
+      "Draw on your experience to consider both the {} and the client's circumstances."
+    ],
+    [
+      "judgement",
+      "Decide case by case whether the {} can be accepted.",
+      "Make an individual decision on acceptance of the {} for each case."
+    ],
+    [
+      "routine",
+      "Handle the {} as trained.",
+      "Use the method you were taught for the {}."
+    ]
+  ],
+  "style": [
+    [
+      "routine",
+      "Complete the {} step following the team guide.",
+      "At this point in the process, complete the work on the {} in the manner set out in the guide the team uses."
+    ],
+    [
+      "clear",
+      "Pass when every field of the {} is present and consistent. Fail otherwise.",
+      "For the {}, any blank or conflicting field means failure. Otherwise pass."
+    ],
+    [
+      "judgement",
+      "Use your judgement on whether the {} is acceptable in the circumstances.",
+      "Given the situation, would you accept the {}? Your call."
+    ],
+    [
+      "clear",
+      "Apply the standard rule: {} within tolerance goes forward, outside goes back.",
+      "Route the {} by the standard tolerance. Within it, advance. Beyond it, return."
+    ],
+    [
+      "routine",
+      "Carry out the {} task per local practice.",
+      "When you come to the part of the task that concerns the {}, follow the customary way of doing things at this location."
+    ],
+    [
+      "clear",
+      "A fixed checklist decides this: all boxes ticked for the {} means continue.",
+      "Use the set checklist for the {}. Every box marked? Go ahead."
+    ],
+    [
+      "judgement",
+      "Weigh the context before deciding on the {}; no two cases are alike.",
+      "Every case differs. Let its particulars inform your call on the {}."
+    ],
+    [
+      "clear",
+      "If the {} is complete and matches the record, proceed; otherwise return it.",
+      "For the {}, advance if complete and matching the record. If not, send back."
+    ],
+    [
+      "routine",
+      "Work through the {} using the usual notes.",
+      "As you go through this part of the work on the {}, refer to the same set of notes you normally use for the task."
+    ],
+    [
+      "judgement",
+      "This needs experience: consider the client's situation alongside the {}.",
+      "Bring experience to bear on the {} and the client's circumstances."
+    ],
+    [
+      "judgement",
+      "Decide case by case whether the {} can be accepted.",
+      "Would you accept the {}? Assess each instance separately."
+    ],
+    [
+      "routine",
+      "Handle the {} as trained.",
+      "The approach to take for this stage of the work on the {} is the one you were taught during your training."
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+{"rid":"RQ16","performers":["P0032","P0039","P0081"],"reviewer":null,"escalate":false,"consult":false,"upskill":[{"person":"P0081","skill":"reconciliation","weeks":4}]}
+{"rid":"RQ17","performers":["P0373","P0582"],"reviewer":"PX020","escalate":false,"consult":true,"upskill":[{"person":"P0582","skill":"verification","weeks":8}]}
+{"rid":"RQ19","performers":["P0304","P0546","PX026"],"reviewer":"P0218","escalate":false,"consult":false,"upskill":[{"person":"P0304","skill":"scheduling","weeks":8},{"person":"P0546","skill":"scheduling","weeks":8},{"person":"PX026","skill":"scheduling","weeks":8}]}
+{"rid":"RQ20","performers":["P0193","PX005"],"reviewer":"P0358","escalate":false,"consult":false,"upskill":[{"person":"P0193","skill":"communication","weeks":4}]}
+{"rid":"RQ23","performers":["P0561"],"reviewer":null,"escalate":false,"consult":false,"upskill":[]}
+{"rid":"RQ24","performers":["P0186","PX019"],"reviewer":null,"escalate":false,"consult":true,"upskill":[{"person":"P0186","skill":"communication","weeks":8},{"person":"PX019","skill":"communication","weeks":8}]}
+{"rid":"RQ27","performers":["P0584"],"reviewer":null,"escalate":false,"consult":false,"upskill":[]}
+{"rid":"RQ28","performers":["P0429"],"reviewer":"P0007","escalate":false,"consult":false,"upskill":[{"person":"P0429","skill":"calculation","weeks":8}]}
+{"rid":"RQ29","performers":["P0456","PX026"],"reviewer":null,"escalate":false,"consult":true,"upskill":[{"person":"P0456","skill":"verification","weeks":8},{"person":"PX026","skill":"verification","weeks":8}]}
+{"rid":"RQ31","performers":["P0135","PX018"],"reviewer":null,"escalate":false,"consult":false,"upskill":[]}
+{"rid":"RQ34","performers":["P0344","P0351"],"reviewer":null,"escalate":false,"consult":false,"upskill":[]}
+{"rid":"RQ35","performers":["P0291"],"reviewer":"P0260","escalate":false,"consult":false,"upskill":[{"person":"P0291","skill":"calculation","weeks":4}]}
+{"rid":"RQ38","performers":["P0312"],"reviewer":null,"escalate":false,"consult":false,"upskill":[]}
+{"rid":"RQ42","performers":["P0372"],"reviewer":"PX026","escalate":false,"consult":false,"upskill":[{"person":"P0372","skill":"intake","weeks":8}]}
+{"rid":"RQ43","performers":["P0544","PX011","PX014"],"reviewer":"PX002","escalate":false,"consult":false,"upskill":[{"person":"P0544","skill":"communication","weeks":8}]}

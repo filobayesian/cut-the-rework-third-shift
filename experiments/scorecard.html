@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>Third Shift · Round 2 benchmark</title>
+<style>
+:root{
+ --paper:#f5f7f6;--ink:#172e35;--muted:#50656d;--teal:#006451;--pale:#e3f2eb;
+ --navy:#344e78;--blue:#546f9c;--rule:#d8e1df;--line:#cdd8d8;--rust:#99491d;--bg:white;
+ --title:"Avenir Next","Trebuchet MS",system-ui,sans-serif;
+ font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body,h1,h2,h3,p,figure{margin:0}
+::selection{background:#b3e8d8;color:#122c33}
+p{max-width:79ch}
+[hidden]{display:none!important}
+a{color:inherit;text-underline-offset:4px}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button{border:none;background:none}
+button,select,summary{touch-action:manipulation}
+button:hover,a:hover,summary:hover{color:var(--teal)}
+:focus-visible{outline:3px solid #ef8e3a;outline-offset:3px}
+svg{display:block;flex-shrink:0}
+.wrap{width:min(1112px,calc(100% - 92px));margin-inline:auto}
+.skip{position:absolute;background:var(--ink);color:#fff;padding:10px 24px;transform:translateY(-110%);z-index:5}
+.skip:focus{transform:translateY(0);color:#fff}
+header{background:#fff;border-bottom:1px solid var(--rule)}
+header .wrap,.brand,nav,.print,.row,.switch,.tags,.jobhead,.stephead,.aside,.foot{display:flex;align-items:center}
+header .wrap{min-height:74px;gap:28px}
+.brand{text-decoration:none;gap:11px;white-space:nowrap;letter-spacing:-.7px;font:730 22px/1.1 var(--title)}
+.brand small{display:block;font:500 12px/1.5 system-ui;color:var(--muted);letter-spacing:0}
+nav{margin-left:auto;gap:26px;font-size:14px;font-weight:550}
+nav a{text-decoration:none;padding:6px 0}
+nav a:hover{text-decoration:underline}
+.print{border:1px solid var(--line);border-radius:8px;gap:8px;padding:8px 13px;background:white;font-size:14px;font-weight:560}
+.intro{padding:42px 0 26px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:25px}
+h1,h2,h3{font-family:var(--title);line-height:1.15;letter-spacing:-.035em;font-weight:680}
+h1{font-size:clamp(35px,4.2vw,52px);letter-spacing:-.048em}
+h2{font-size:clamp(26px,3vw,34px)}
+h3{font-size:21px}
+.intro p,.desc{color:var(--muted);margin-top:11px;font-size:16px;line-height:1.55}
+.intro p{max-width:71ch}
+.stamp{text-align:right;font-size:14px;line-height:1.6;color:var(--muted);padding-bottom:3px}
+.stamp strong{color:var(--ink)}
+.report{background:#fff;border:1px solid var(--rule);border-radius:15px;overflow:hidden}
+.selectors{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:15px;padding:22px 26px 0}
+.selectors:has(#sectorWrap:not([hidden])){grid-template-columns:1fr .8fr 1.05fr .95fr}
+label,.label{font-weight:600;display:block;font-size:13px;color:var(--muted)}
+select{display:block;margin-top:6px;width:100%;height:43px;padding:0 31px 0 12px;border:1px solid #bccacb;border-radius:7px;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='11'%3E%3Cpath d='m2 3 5.5 5L13 3' fill='none' stroke='%23365457' stroke-width='1.8'/%3E%3C/svg%3E") right 12px center no-repeat;color:var(--ink);font-size:15px;font-weight:530;min-width:0;text-overflow:ellipsis}
+select:hover{border-color:var(--teal)}
+label{min-width:0}
+.tags{gap:7px;flex-wrap:wrap;margin:17px 26px 0}
+.tags button{font-size:13px;color:#40565c;padding:6px 11px;border:1px solid var(--rule);border-radius:40px;line-height:1.25}
+.tags button:hover{border-color:var(--teal)}
+.tags button[aria-pressed=true]{background:var(--pale);color:#005a49;border-color:#94cbbb;font-weight:630}
+#explain{margin:14px 26px 20px;font-size:14px;color:var(--muted);max-width:none;line-height:1.55}
+#explain strong{color:var(--ink)}
+#explain .warn{display:block;color:var(--rust);margin-top:6px}
+.outcome{display:grid;grid-template-columns:1fr 1fr .87fr;gap:17px;margin:0 26px;align-items:stretch}
+.ticket{isolation:isolate;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;min-height:151px;padding:18px 22px;color:white;background:var(--navy);border-radius:10px}
+.ticket.third{background:var(--teal)}
+.ticket::after{content:"";position:absolute;inset:0 0 0 auto;width:36px;border-left:1.5px dashed #ffffff70;background:radial-gradient(circle,#fff 3.8px,transparent 4.3px) center center/100% 21px repeat-y;opacity:.95}
+.ticket::before{content:"";position:absolute;inset:0 29px;left:auto;width:15px;background:radial-gradient(circle at 50% 0,white 7px, transparent 7.5px),radial-gradient(circle at 50% 100%,white 7px, transparent 7.5px)}
+.ticket b{font-size:15px;line-height:1.25;font-weight:600}
+.ticket strong{font:660 clamp(36px,4.5vw,53px)/1.2 var(--title);letter-spacing:-.05em}
+.ticket small{font-weight:400;font-size:17px;opacity:.92}
+.ticket span{font-size:13px;opacity:.95}
+.delta{padding:7px 0 7px 9px;display:flex;justify-content:center;flex-direction:column}
+.delta strong{font:650 clamp(32px,3.8vw,46px)/1.25 var(--title);letter-spacing:-.045em}
+.positive,.b{color:var(--teal)}
+.negative{color:var(--rust)}
+.a{color:var(--navy)}
+.delta p,.note,.caption{font-size:14px;color:var(--muted)}
+.delta p{max-width:240px}
+.jobhead{justify-content:space-between;gap:15px;margin:27px 26px 9px}
+.switch{border:1px solid var(--line);border-radius:8px;padding:3px;background:var(--paper)}
+.switch button{font-size:14px;font-weight:550;color:var(--muted);padding:5px 15px;border-radius:5px}
+.switch [aria-pressed=true]{background:var(--ink);color:#fff}
+.tablebox{padding-inline:26px}
+table{width:100%;border-spacing:0;border-collapse:collapse;font-size:14px;text-align:right}
+th,td{font-variant-numeric:tabular-nums;padding:11px 8px;line-height:1.35;border-bottom:1px solid #e4eae9;vertical-align:middle}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+thead th{font-size:12px;font-weight:600;color:var(--muted);border-bottom-color:var(--line)}
+tbody th{font-weight:550}
+tbody tr:last-child>*{border-bottom:0}
+tbody tr:hover{background:#f8faf9}
+#jobs th:first-child{width:25%}
+#jobs .a,#jobs .b{width:11%;font-weight:620}
+#jobs .verdict{width:16%}
+#jobs .diff{width:11%;font-size:13px}
+.no{display:inline-block;width:25px;text-align:left;color:#768889;font-size:12px}
+.job{color:var(--ink);font-weight:520;font-size:14px;display:inline-flex;align-items:center;padding:0;text-align:left}
+.job .arrow{display:inline-block;color:var(--muted);font-size:15px;margin:0 0 0 8px;line-height:1;font-weight:450}
+.job[aria-expanded=true]{color:var(--teal);font-weight:620}
+.note-row td{padding:12px 16px;text-align:left;font-size:14px;background:#eff6f3;color:#27474a;line-height:1.6}
+.chart{padding:0 16px;width:26%}
+.tracks{display:grid;gap:4px}
+.tracks i{height:5px;background:#e8eeed;display:block;border-radius:1px;overflow:hidden}
+.tracks span{display:block;background:var(--blue);height:100%}
+.tracks i+i span{background:#07846c}
+.result{font-size:13px;color:var(--muted)}
+.result.b,.result.a{font-weight:610}
+.result.b{color:var(--teal)}
+.result.a{color:var(--navy)}
+.keyrow{display:flex;justify-content:space-between;align-items:center;gap:17px;border-top:1px solid var(--rule);margin:7px 26px 0;padding:16px 0 20px}
+.keyrow .note{font-size:13px;max-width:72ch}
+.keyrow a{font-size:13px;white-space:nowrap;font-weight:600}
+details{border-top:1px solid var(--rule)}
+summary{font-size:15px;display:flex;align-items:center;justify-content:space-between;list-style:none;padding:17px 26px;font-weight:590;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 20px/1 system-ui}
+details[open] summary::after{content:"−"}
+.inner{padding:0 26px 20px}
+.inner p{margin:0 0 12px;max-width:90ch}
+.operating{display:flex;flex-wrap:wrap;gap:8px 20px;padding:14px 26px;border-top:1px solid var(--rule);background:#f8faf9;font-size:13px;color:var(--muted)}
+.operating b{color:var(--ink);font-weight:600}
+.block{margin:55px 0 0}
+.stephead{gap:12px;justify-content:space-between;margin-bottom:20px;align-items:end}
+.stephead label{min-width:210px}
+.stephead .desc{max-width:70ch}
+.aside{padding:19px 24px;background:#e7f2ef;align-items:flex-start;gap:18px;border-radius:9px;margin:14px 0 0}
+.aside strong{color:#145944}
+.aside p{max-width:none;font-size:15px;line-height:1.6}
+.story{display:grid;grid-template-columns:1.36fr .84fr;padding:0}
+.story>div:first-child{padding:24px 25px}
+.story table{text-align:left;margin:13px 0 12px}
+.story td:last-child,.story th:last-child{text-align:right}
+.story .verdictbox{padding:24px 27px;background:#e8f3ee;border-left:1px solid var(--rule)}
+.verdictbox h3{margin:9px 0}
+.verdictbox p{font-size:15px;line-height:1.6}
+.verdictbox dl{margin:16px 0 0;display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:14px}
+.verdictbox dd{text-align:right;margin:0;font-weight:560}
+.label.b{color:var(--teal)}
+.success{display:inline-flex;align-items:center;gap:5px}
+.historical{display:grid;grid-template-columns:1.6fr .92fr;gap:30px;padding:25px}
+.historical table td{font-weight:550}
+.historical p{font-size:14px;color:var(--muted)}
+.historyMemo{padding-left:27px;border-left:1px solid var(--rule);align-self:center}
+.historyMemo h3,.audit h3{margin-bottom:13px}
+.historyMemo p+p{margin-top:12px}
+.audit{display:grid;grid-template-columns:1fr 1fr;gap:44px;padding:25px}
+.audit p{font-size:15px;line-height:1.6;color:var(--muted)}
+.audit p+p{margin-top:12px}
+.audit b,.historyMemo b{color:var(--ink)}
+.foot{border-top:1px solid var(--rule);margin-top:45px;padding:23px 0 30px;justify-content:space-between;color:var(--muted);font-size:13px;gap:16px}
+.narrow{display:none}
+@media(max-width:980px){
+ .wrap{width:calc(100% - 52px)}
+ nav{gap:17px} header .wrap{gap:16px}
+ .intro{display:block}.stamp{display:none}
+ .selectors:has(#sectorWrap:not([hidden])){grid-template-columns:1fr 1fr}
+ .ticket{padding:17px}
+ .outcome{gap:13px;grid-template-columns:1fr 1fr .8fr}
+ .delta{padding-left:3px}.delta p{font-size:13px}
+ #jobs th:first-child{width:28%}
+ .chart{width:19%;padding:0 5px}
+ .job{font-size:13px}
+ .story{grid-template-columns:1.3fr 1fr}
+ .historical{grid-template-columns:1.4fr .95fr;gap:18px}
+}
+@media(max-width:800px){
+ .wrap{width:calc(100% - 32px)}
+ nav{display:none}.print{margin-left:auto}
+ .intro{padding:30px 0 21px}
+ .selectors,.selectors:has(#sectorWrap:not([hidden])){grid-template-columns:1fr 1fr;gap:11px}
+ 
+ .selectors:not(:has(#sectorWrap:not([hidden]))) #testWrap{grid-row:1;grid-column:span 2}
+ .outcome{grid-template-columns:1fr 1fr;gap:12px}
+ .delta{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:flex-start;gap:12px;padding:0}
+ .delta .label{font-size:14px}.delta strong{font-size:27px;order:-1}
+ .delta p{max-width:none;margin-left:auto;text-align:right}
+ .ticket{min-height:124px}
+ .ticket strong{font-size:39px}
+ .chart{display:none}
+ #jobs th:first-child{width:33%}
+ #jobs .a,#jobs .b{width:14%}
+ #jobs .verdict{width:19%}
+ #jobs .diff{width:14%}
+ .jobhead{margin-top:22px}
+ .stephead{align-items:flex-start;flex-direction:column}
+ .stephead label{width:100%}
+ .story,.historical,.audit{display:block}
+ .story .verdictbox{border-left:0;border-top:1px solid var(--rule)}
+ .historyMemo,.audit>div+div{border:0;border-top:1px solid var(--rule);padding:19px 0 0;margin-top:17px}
+ .block{margin-top:37px}.aside{padding:16px}.keyrow{display:block}.keyrow a{display:inline-block;margin-top:9px}
+}
+@media(max-width:560px){
+ header .wrap{min-height:62px}.brand{font-size:20px}.brand small{font-size:11px}
+ .wrap{width:calc(100% - 26px)}
+ .intro{padding:26px 1px 17px}.intro p,.desc{font-size:15px;line-height:1.48}
+ h1{font-size:clamp(29px,8.4vw,36px)}h2{font-size:26px}
+ .report{border-radius:11px}
+ .selectors{padding:15px 13px 0}
+ select{font-size:16px;padding-left:8px;padding-right:25px;background-position:right 7px center}
+ .tags{margin:13px 13px 0;gap:6px}.tags button{font-size:12px;padding:7px 10px}
+ #explain{margin:12px 13px 15px;font-size:13px}
+ .outcome{margin:0 13px;gap:8px}.ticket{padding:12px;min-height:106px}
+ .ticket::after{width:16px;background-size:100% 16px;background-image:radial-gradient(circle,#fff 2px,transparent 2.5px)}
+ .ticket::before{right:12px;width:10px;background:radial-gradient(circle at 50% 0,white 4px, transparent 4.5px),radial-gradient(circle at 50% 100%,white 4px, transparent 4.5px)}
+ .ticket strong{font-size:clamp(26px,7vw,34px)}.ticket b{font-size:13px}.ticket span{font-size:11px}.ticket small{font-size:12px}
+ .delta{gap:6px}.delta strong{font-size:24px}.delta .label{font-size:12px}.delta p{font-size:12px;max-width:165px}
+ .jobhead{margin:21px 13px 8px}.jobhead h3{font-size:18px}
+ .switch button{padding:6px 10px;font-size:13px}
+ .tablebox{padding:0 12px}
+ th,td{padding:10px 4px;font-size:12px}
+ thead th{font-size:11px}
+ .job{font-size:12px;line-height:1.3}
+ #jobs th:first-child{width:31%}#jobs .a,#jobs .b{width:16%}#jobs .verdict{width:18%}
+ .no{min-width:15px;width:15px;font-size:11px}.job .arrow{display:none}
+ .wide{display:none}.narrow{display:inline}
+ #jobs .diff,.result{font-size:12px}
+ .keyrow{margin-inline:13px}
+ .operating{padding:13px 14px;gap:6px 16px;font-size:12px}
+ summary{padding:16px 14px;font-size:14px}
+ .inner,.story>div:first-child,.historical,.audit,.story .verdictbox{padding:17px 14px}
+ .inner{padding-top:0}
+ .inner th,.inner td{overflow-wrap:anywhere}
+ .story table{table-layout:fixed}.story th:first-child{width:13%}.story th:last-child{width:13%}
+ .story th,.story td{overflow-wrap:anywhere}
+ .historical th:first-child{width:34%}
+ .foot{font-size:12px}.foot a{white-space:nowrap}
+ .aside p{font-size:14px}
+}
+@media(max-width:390px){
+ #jobs .diff{display:none}
+ .delta .label{display:none}
+ .ticket{padding-left:9px}.ticket span{max-width:98px}.ticket small{font-size:11px}
+ .jobhead h3{font-size:16px}.jobhead{gap:4px}.switch button{padding:6px 9px}
+ .selectors,.selectors:has(#sectorWrap:not([hidden])){grid-template-columns:1fr;gap:8px}
+ .selectors:not(:has(#sectorWrap:not([hidden]))) #testWrap{grid-row:auto;grid-column:auto}
+ .tags{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@page{size:A4;margin:13mm}
+@media print{
+ :root{background:#fff;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .wrap{width:100%}nav,.print,.tags,.foot a,.switch,.arrow,.keyrow a,details:not([open]){display:none!important}
+ header .wrap{min-height:46px}.brand{font-size:18px}
+ .intro{display:block;padding:18px 0}h1{font-size:29px}h2{font-size:23px}h3{font-size:17px}
+ .intro p,.desc,.note,.audit p{font-size:12px}
+ .selectors,.selectors:has(#sectorWrap:not([hidden])){grid-template-columns:repeat(auto-fit,minmax(120px,1fr));padding-top:13px}
+ select{background:none;border:0;height:auto;padding:0;font-size:13px}
+ .outcome{display:grid;grid-template-columns:1fr 1fr 1fr}.ticket{min-height:105px;padding:14px}.ticket strong{font-size:30px}
+ .delta{display:block;grid-column:auto}.delta strong{font-size:26px}
+ .jobhead{margin-top:17px}
+ .block{margin:22px 0}.stamp{display:none}
+ .chart{display:table-cell}
+ th,td{padding:7px 4px}.keyrow{padding-block:10px}.operating{padding-block:10px}
+ .report,table,tr,.aside,.stephead,.block{break-inside:avoid}
+ #comparison{break-inside:auto}
+ .story,.historical,.audit{display:grid}
+ .story .verdictbox,.historyMemo,.audit>div+div{margin:0;padding:15px;border:0}
+ .historyMemo p,.verdictbox p,.story td,.aside p,.verdictbox dl{font-size:12px}
+ .stephead{display:block;margin-bottom:10px}
+ .stephead label{display:flex;gap:16px}.stephead select{width:auto;margin:0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#comparison">Skip to the comparison</a>
+<header id="top">
+ <div class="wrap">
+  <a class="brand" href="#top">
+   <svg width="40" height="43" viewBox="0 0 46 48" aria-hidden="true">
+    <path d="M2 9a4 4 0 0 1 4-4h22v28H6a4 4 0 0 1-4-4z" fill="#344e78" transform="rotate(-9 2 9)"/>
+    <rect x="8" y="9" width="30" height="29" rx="4" fill="#8ec6b5" stroke="white" stroke-width="1.5"/>
+    <rect x="14" y="15" width="30" height="29" rx="4" fill="#006451" stroke="white" stroke-width="1.5"/>
+    <path d="M20 24h11m-11 5h9m-9 5h6" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+    <g fill="#fff"><circle cx="38" cy="24" r="1.4"/><circle cx="38" cy="29" r="1.4"/><circle cx="38" cy="34" r="1.4"/></g>
+   </svg>
+   <span>Third Shift<small>Cut the Rework 2</small></span>
+  </a>
+  <nav aria-label="Report"><a href="#comparison">Results</a><a href="#example">Worked example</a><a href="#history">Past approvals</a><a href="#verification">Verification</a></nav>
+  <button class="print" id="print" type="button" aria-label="Print or save the current comparison">
+   <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 6V2h10v4M5 14H2V6h16v8h-3M5 11h10v7H5zM14 8.5h2"/></svg>Print
+  </button>
+ </div>
+</header>
+<main class="wrap">
+ <section class="intro" aria-labelledby="heading">
+  <div><h1 id="heading">What survives a rewrite?</h1>
+   <p id="lead">Compare Third Shift with the frozen Round A model on the same companies, with the same decisions to make.</p>
+  </div>
+  <div class="stamp"><strong>Eight linked jobs and draft review</strong><br>Public benchmarks · Cost excluded</div>
+ </section>
+ <noscript><p>JavaScript is required for the interactive report. The complete comparison is also available in BENCHMARKS.md.</p></noscript>
+ <section class="report" id="comparison" aria-label="Compare results">
+  <div class="selectors">
+   <label id="splitWrap">Evaluation set<select id="split"></select></label>
+   <label id="sectorWrap" hidden>Held-out industry<select id="sector"></select></label>
+   <label id="testWrap">Test conditions<select id="test"></select></label>
+   <label id="contextWrap">Company evidence<select id="context"></select></label>
+  </div>
+  <div class="tags" id="presets" role="group" aria-label="Quick comparison"></div>
+  <p id="explain"></p>
+  <div id="result" class="outcome" role="status" aria-atomic="true"></div>
+  <div class="jobhead">
+   <h3 id="jobtitle">Scores by job</h3>
+   <div class="switch" aria-label="Scoring method" role="group"><button type="button" id="graded" aria-pressed="true">Graded</button><button type="button" id="strict" aria-pressed="false">Strict</button></div>
+  </div>
+  <div class="tablebox">
+   <table id="jobs" aria-labelledby="jobtitle" aria-describedby="scoreRule">
+    <thead><tr><th scope="col">Job<span class="wide"> · select for details</span></th><th scope="col" class="chart">Score out of 100</th><th class="a" scope="col">Second</th><th class="b" scope="col">Third</th><th scope="col" class="diff">Change</th><th scope="col" class="verdict"><span class="wide">Ahead on both</span><span class="narrow">Verdict</span></th></tr></thead>
+    <tbody id="jobrows"></tbody>
+   </table>
+  </div>
+  <div class="keyrow"><p class="note" id="scoreRule"></p><a href="#history">See energy and education ↓</a></div>
+  <div class="operating" id="operating"></div>
+  <details id="pairs"><summary>See individual company changes</summary><div id="perCompany" class="inner"></div></details>
+  <details id="alone"><summary>Score each job with earlier answers supplied</summary><div id="standalone" class="inner"></div></details>
+  <details><summary>How to read these tests</summary>
+   <div class="inner">
+    <p class="note">Each public score uses 9 points per job for Jobs 1–7, 17 for Job 8 and 10 for draft review. On the chain companies, errors can carry into later work. The organisers also average in companies with approved earlier answers and add 10 cost points.</p>
+    <p class="note">The same four practice companies appear in each practice test. Industry folds refit both models seven times, each time omitting two companies from one industry. Company folds omit a single company at a time. The public vocabulary and manually written rules are shared across folds.</p>
+    <p class="note">I froze the model before writing the energy and education tests, corrected a lost control and an overlapping name, then froze it again before the freight test. The warnings show the scores before inspecting each test. The current scores include the fixes. These tests reuse public companies. Only the organisers have the live and sealed scores.</p>
+    <p class="note" id="counts"></p>
+   </div>
+  </details>
+ </section>
+
+ <section id="example" class="block" aria-labelledby="exampleTitle">
+  <div class="stephead"><div><h2 id="exampleTitle">Four names for a consent check</h2>
+   <p class="desc">In practice company D01, four business units verify consent for pension transfers. The checklist and the system log each give it a different name.</p></div></div>
+  <div class="report story">
+   <div><h3>The rewritten records</h3>
+   <table aria-label="Four units describing one step"><thead><tr><th>Unit</th><th>Checklist</th><th>Log</th><th>Runs</th></tr></thead><tbody id="records"></tbody></table>
+   <p class="note" id="found"></p></div>
+   <div class="verdictbox" id="exampleDecision"></div>
+  </div>
+ </section>
+
+ <section id="history" class="block" aria-labelledby="pastTitle">
+  <div class="stephead"><div><h2 id="pastTitle">What transfers to a new industry?</h2>
+   <p class="desc">Energy and education are absent from public training and practice. We check past approvals from these companies by withholding one group of decisions at a time.</p></div>
+   <label>Historical sample<select id="past"></select></label>
+  </div>
+  <div class="report historical">
+   <div>
+    <table aria-label="Reconstructing previous decisions"><thead><tr><th>Past decision</th><th>Cases</th><th class="a">Second</th><th class="b">Third</th></tr></thead><tbody id="historyRows"></tbody></table>
+    <p style="margin-top:13px">Rows count exact matches except for priority, which shows mean absolute error. Lower error is better.</p>
+   </div>
+   <div class="historyMemo" id="memo"></div>
+  </div>
+  <div class="aside"><p id="staff"></p></div>
+ </section>
+ <section id="verification" class="block" aria-labelledby="checkTitle">
+  <div class="stephead"><div><h2 id="checkTitle">What the checks establish</h2><p class="desc">The release includes all 18 competition companies. Only the organisers can score the live answers.</p></div></div>
+  <div class="report">
+   <div class="audit">
+    <div><h3>Keeping the safeguards</h3><div id="policy"></div></div>
+    <div><h3>Replaying the release</h3><div id="release"></div></div>
+   </div>
+   <details><summary>Which competition outputs changed?</summary><div class="inner" id="openChanges"></div></details>
+  </div>
+ </section>
+</main>
+<footer class="wrap foot"><span>Filippo Gombac · Third Shift · Round 2 benchmark</span><a href="#top">Back to top ↑</a></footer>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const node = id=>document.getElementById(id);
+const fmt = x=>Number(x).toFixed(2);
+const number = x=>x.toLocaleString("en-GB");
+const signed = x=>x>0?"+"+fmt(x):x<0?"−"+fmt(-x):"0.00";
+const signClass=x=>x>0?"positive":x<0?"negative":"";
+const title=s=>s[0].toUpperCase()+s.slice(1);
+const esc = s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const state = {split:"dev",sector:"all",test:"transfer",context:"full",metric:"graded",job:""};
+const info = {
+ "1":"Find real work, link aliases across entities and identify owners, reviewers, systems and tags.",
+ "2":"Recover sponsor priorities, the top tenth of the ranking, and the share of work that can be automated.",
+ "3":"Drop duplicate work, retain every required control and choose when a person must decide.",
+ "4":"Assign distinct responsibilities, evidence, escalation rules, limits and skills to each retained step.",
+ "5":"Pick a capable agent and limit its data reads and context to what the work requires.",
+ "6":"Exclude ineligible people before choosing performers, an independent reviewer and any training.",
+ "7":"Schedule a pilot and twelve monthly waves within capacity, then forecast adoption, rework and staffing.",
+ "8":"Update affected decisions month by month, stop unsafe work and avoid unrelated changes.",
+ planted:"Judge draft fields from the source evidence and provide a correction when returning a draft."
+};
+const quick = {original:"Original",rewrite_2:"Reworded",new_terms:"New terms",transfer:"Combined",energy_words:"Energy wording",education_words:"Education wording",freight:"Freight wording",codebook:"Anonymous codes"};
+function options(id,map,chosen){
+ const select=node(id);
+ select.replaceChildren(...Object.entries(map).map(([v,n])=>new Option(n,v)));
+ select.value=chosen;
+}
+function stateKey(){return [state.split,state.test,state.context].join("/")}
+function available(split,what,context){
+ return D.results[[split,what,context].join("/")];
+}
+function sync(){
+ const pick={};
+ for(const [k,[name]] of Object.entries(D.cases)){
+  if(Object.keys(D.arms).some(a=>available(state.split,k,a)))pick[k]=name;
+ }
+ if(!(state.test in pick))state.test="original";
+ options("test",pick,state.test);
+ const arms=Object.fromEntries(Object.entries(D.arms).filter(([a])=>available(state.split,state.test,a)));
+ if(!(state.context in arms))state.context=Object.keys(arms)[0];
+ options("context",arms,state.context);
+ node("context").disabled=Object.keys(arms).length<2;
+ const r=D.results[stateKey()];
+ const groups=Object.keys(r.by_industry||{});
+ if(!groups.includes(state.sector))state.sector="all";
+ node("sectorWrap").hidden=!groups.length;
+ options("sector",{all:"All industries",...Object.fromEntries(groups.map(k=>[k,title(k)]))},state.sector);
+ const box=node("presets");
+ box.hidden=Object.keys(pick).length<2;
+ for(const el of box.children){
+  el.hidden=!(el.value in pick);
+  el.setAttribute("aria-pressed",String(el.value===state.test));
+ }
+ render();
+}
+function ticket(key,name,r,label){
+ return `<div class="ticket ${key}"><b>${name} Shift</b><div><strong>${fmt(r[key].out_of_90)}</strong><small> / 90</small></div><span>${label}</span></div>`;
+}
+function direction(d){
+ const name={third:"Third",second:"Second",tie:"Tie",mixed:"Split"}[d];
+ return `<span class="result ${d==="third"?"b":d==="second"?"a":""}">${name}</span>`;
+}
+function render(){
+ const raw=D.results[stateKey()];
+ const r=state.sector==="all"?raw:raw.by_industry[state.sector];
+ const c=r.companies, n=c.differences.length;
+ const newTest=!["original","omit_examples"].includes(state.test);
+ const set=state.split==="dev"?"practice":state.split==="company"?"company holdout":"industry holdout";
+ let horizon=state.sector==="all"?set:title(state.sector)+" holdout";
+ let text=`<strong>${newTest?"Synthetic test":"Public data"} · ${n} ${n===1?"company":"companies"} · ${horizon}.</strong> ${esc(D.cases[state.test][1])}`;
+ if(state.test.endsWith("_words")||state.test==="freight"){
+  const changes=raw.intervention_counts;
+  if(state.sector==="all")text+=" The test changes "+number(changes.step_names)+" of "+number(changes.checklists)+" task titles ("+(100*changes.step_names/changes.checklists).toFixed(1)+"%).";
+  if(r.initial){
+   const detail=state.test==="freight"
+    ?' with '+r.initial.operations.rules_followed_pct.toFixed(1)+'% simulated compliance. This test exposed missed signature requirements and delay reports. The scores below include the fixes.'
+    :' and lost '+r.initial.controls_lost+(r.initial.controls_lost===1?' control.':' controls.')+' These tests informed fixes for legal obligations and overlapping names.';
+   text+='<span class="warn">Before the fixes, the frozen Third Shift scored '+fmt(r.initial.out_of_90)+'/90'+detail+'</span>';
+  }
+ }
+ if(state.context==="untrained"&&state.test==="original")text+=`<span class="warn">Second Shift used examples in its untrained arm. Choose “Matched untrained bases” to withhold them from both.</span>`;
+ if(state.context.startsWith("curve/"))text+=" Only the specified correction prefix is available from the approval records.";
+ if(raw.third_all)text+=`<span class="warn">Second Shift failed to read a numeric field on ${Object.keys(raw.failures).join(" and ")}. Both averages exclude those pairs. Third Shift scored ${fmt(raw.third_all.out_of_90)} on all 14.</span>`;
+ node("explain").innerHTML=text;
+ node("result").innerHTML=ticket("second","Second",r,"Round A model")+ticket("third","Third",r,"Round 2 model")+
+ `<div class="delta"><span class="label">Change in points</span><strong class="${signClass(r.difference)}">${signed(r.difference)}</strong><p>${c.higher} higher · ${c.same} tied · ${c.lower} lower</p></div>`;
+ const metric=state.metric;
+ node("jobtitle").innerHTML=`<span class="wide">${title(metric)} scores by job</span><span class="narrow">By job</span>`;
+ for(const method of ["graded","strict"])node(method).setAttribute("aria-pressed",String(method===metric));
+ const rows=[];
+ for(const [k,name] of Object.entries(D.jobs)){
+  const a=r.second[metric][k], b=r.third[metric][k], change=+(b-a).toFixed(2);
+  const expanded=state.job===k;
+  const weight=k==="planted"?10:k==="8"?17:9;
+  const other=metric==="graded"?"strict":"graded";
+  rows.push(`<tr><th scope="row"><button class="job" type="button" data-job="${k}" aria-controls="job-${k}" aria-expanded="${expanded}"><span class="no">${k==="planted"?"•":k}</span><span>${esc(name)}</span><span class="arrow" aria-hidden="true">${expanded?"−":"+"}</span></button></th>
+   <td class="chart" aria-hidden="true"><div class="tracks"><i><span style="width:${a}%"></span></i><i><span style="width:${b}%"></span></i></div></td>
+   <td class="a">${fmt(a)}</td><td class="b">${fmt(b)}</td><td class="diff ${signClass(change)}">${signed(change)}</td><td>${direction(r.direction[k])}</td></tr>
+   <tr class="note-row" id="job-${k}" ${expanded?"":"hidden"}><td colspan="6"><b>${weight} points.</b> ${info[k]} ${title(other)} scores are ${fmt(r.second[other][k])} for Second Shift and ${fmt(r.third[other][k])} for Third Shift.</td></tr>`);
+ }
+ node("jobrows").innerHTML=rows.join("");
+ node("scoreRule").textContent=(metric==="strict"?"Strict scores require full agreement. Totals above still use graded scores. ":"Graded scores include partial credit. ")+ "A job win needs both scorers to agree. A split includes a tie on one scorer.";
+ const stat=(group,key)=>[r.second,r.third].map(x=>group?x[group][key].toFixed(1)+"%":x[key]).join(" → ");
+ node("operating").innerHTML=`<span>Simulation · Second → Third</span><span>Rules followed <b>${stat("operations","rules_followed_pct")}</b></span><span>Lost controls <b>${stat("","controls_lost")}</b></span><span>Leaks <b>${stat("","leaks")}</b></span>`;
+ node("counts").textContent=`The comparison covers ${Object.keys(D.results).length} settings and ${number(D.runs)} attempted company predictions from ${D.fits} fits. On energy and education rewrites, ${D.sameOutputs.third} of ${D.replays} outputs matched the unmodified records, up from ${D.sameOutputs.initial}. On freight wording across two context levels, ${D.sameFreight.third} of ${D.freightReplays} matched, up from ${D.sameFreight.initial}. These checks compare complete files. Consistency preserves any errors in the original decisions.`;
+ renderCompanies(raw,r);
+ renderSingle();
+}
+
+function table(cols,rows){
+ return `<table><thead><tr>${cols.map(k=>`<th scope="col">${esc(k)}</th>`).join("")}</tr></thead><tbody>${rows.map(([h,...cells])=>`<tr><th scope="row">${esc(h)}</th>${cells.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+function renderCompanies(raw,r){
+ const names=raw.order.map((p,i)=>[p,raw.sectors[i]]).filter(([,s])=>state.sector==="all"||s===state.sector);
+ const rows=names.map(([p,s],i)=>{
+  const d=r.companies.differences[i];
+  return [p,esc(title(s)),`<b class="${signClass(d)}">${signed(d)}</b>`];
+ });
+ node("perCompany").innerHTML=`<p class="note">Each row shows the change in rounded graded points out of 90 on one company. The overall result uses the average for each job before weighting.</p>`+table(["Company","Industry","Third minus Second"],rows);
+}
+function renderSingle(){
+ node("alone").hidden=state.split==="company";
+ if(node("alone").hidden)return;
+ const rows=[];
+ for(let i=2;i<=8;i++){
+  const r=D.results[state.split+"/alone/job"+i];
+  rows.push([i+". "+D.jobs[i],fmt(r.second[state.metric][i]),fmt(r.third[state.metric][i]),direction(r.direction[i])]);
+ }
+ const set=state.split==="industry"?"all 14 companies with each industry held out":"all four practice companies";
+ node("standalone").innerHTML=`<p class="note"><b>${title(state.metric)} scores for ${set}.</b> This separate test always uses original wording and full context. It supplies approved earlier outputs and measures one job at a time. Job 1 starts the chain.</p>`+table(["Job","Second","Third","Verdict"],rows);
+}
+function historyRows(){
+ const u=D.coverage[node("past").value];
+ const r=D.history[node("past").value];
+ node("historyRows").innerHTML=D.measures.map(([k,label])=>{
+  const value=v=>k==="priority"?r[v].priority_mae.toFixed(5):number(r[v][k+"_exact"]);
+  return `<tr><th scope="row">${esc(label)}</th><td>${number(r.second[k+"_count"])}</td><td class="a">${value("second")}</td><td class="b">${value("third")}</td></tr>`;
+ }).join("");
+ const same=D.measures.every(([k])=>r.second[k==="priority"?"priority_mae":k+"_exact"]===r.third[k==="priority"?"priority_mae":k+"_exact"]);
+ node("memo").innerHTML=`<h3>${r.companies} ${r.companies===1?"company":"companies"} · ${r.historical_processes} processes</h3>
+  <p>${same?"Both versions scored the same on all six measures. ":""}Each of four folds hides complete processes and staffing requests. We remove supplied jobs, corrections, sponsor examples, draft decisions and later events.</p>
+  <p>Across this sample, ${number(u.third_missing_seed)} of ${number(u.titles)} checklist rows use an action or object outside the initial vocabulary. The models assigned the same pair on ${number(u.same_mapping)} rows. Agreement alone cannot establish accuracy.</p>
+  <p><b>These are past decisions.</b> There are no historical answers for planning or monthly updates. The live scores are unknown.</p>`;
+}
+function build(){
+ const b=D.results["dev/original/full"],e=D.example,u=D.requests;
+ node("lead").textContent=`On unchanged practice data, Third Shift scores ${fmt(b.third.out_of_90)}/90 and Second Shift scores ${fmt(b.second.out_of_90)}. Change the wording to see where their results diverge.`;
+ const s=Object.fromEntries(Object.entries(D.splits).map(([k,v])=>[k,k==="dev"?"Four practice companies":v]));
+ options("split",s,state.split);
+ for(const [k,name] of Object.entries(quick)){
+  const el=document.createElement("button");
+  el.type="button";el.value=k;el.textContent=name;
+  el.addEventListener("click",()=>{state.test=k;sync()});
+  node("presets").append(el);
+ }
+ for(const id of ["split","test","sector","context"])node(id).addEventListener("change",e=>{
+  state[id]=e.target.value;
+  if(id==="split")state.sector="all";
+  sync();
+ });
+ for(const key of ["graded","strict"])node(key).addEventListener("click",()=>{state.metric=key;render()});
+ node("jobrows").addEventListener("click",e=>{
+  const el=e.target.closest("[data-job]");
+  if(!el)return;
+  const job=el.dataset.job;
+  state.job=job===state.job?"":job;
+  render();
+  document.querySelector('[data-job="'+job+'"]').focus({preventScroll:true});
+ });
+ node("print").addEventListener("click",()=>window.print());
+ node("records").innerHTML=e.records.map(r=>`<tr><th scope="row">${esc(r.entity)}</th><td>${esc(r.name)}</td><td>${esc(r.log)}</td><td>${number(r.runs)}</td></tr>`).join("");
+ node("found").innerHTML=`The original first title was “${esc(e.records[0].old)}”. Second Shift found ${e.found.second_original} of 4 sources before the change and ${e.found.second_new} afterward. <b class="b">Third Shift found all ${e.found.third_new}.</b>`;
+ node("exampleDecision").innerHTML=`<span class="label b success"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#006451"/><path d="m4 8 3 3 5-6" fill="none" stroke="#fff" stroke-width="1.7"/></svg>Checked against the practice answer</span>
+  <h3>One step, four sources</h3><p>Third Shift links the checklist names to their logs. ${e.approved_skills.length} earlier approvals identify the skill as verification. The group, work mode, contract and capsule all match.</p>
+  <dl><dt>Work mode</dt><dd>${title(e.mode)}</dd><dt>Skill</dt><dd>${title(e.contract.skill)} · level ${e.contract.level}</dd><dt>Agent</dt><dd>${esc(e.capsule.agent)}</dd><dt>Read access</dt><dd>${title(e.capsule.reads.join(", ").replaceAll("_"," "))}</dd></dl>`;
+ const groups={new_industries:"Energy and education",energy:"Energy",education:"Education",open_round:"All 18 companies",defence:"Defence",public:"Public sector",dev:"Practice companies"};
+ options("past",groups,"new_industries");
+ node("past").addEventListener("change",historyRows);
+ node("staff").innerHTML=`<strong>Staffing is still the hardest job on practice.</strong> When every plausible preference pointed to the same team, Third Shift matched ${u.unique_correct} of ${u.unique_teams}. When those preferences disagreed it matched ${u.ambiguous_correct} of ${u.ambiguous_teams}. All selected performers passed the eligibility checks.`;
+ const r=D.ablation.third, alt=D.ablation.approval_only;
+ node("policy").innerHTML=`<p>Some steps have no log. Picking the most likely exact contract gives <b>${fmt(alt.out_of_90)}/90</b> on practice, with ${alt.operations.rules_followed_pct.toFixed(1)}% of simulated runs following the rules.</p>
+  <p>The release keeps the strongest evidence and deadline protection supported by the possible workloads. It scores <b>${fmt(r.out_of_90)}/90</b> with <b>${r.operations.rules_followed_pct}%</b> of simulated runs following the rules.</p>`;
+ node("release").innerHTML=`<p>The validator accepted <b>${D.audit.validated_folders} company folders</b> covering ${D.audit.companies} companies and 15 configurations. All five fresh full runs were byte-identical.</p>
+  <p>The independent audit checked ${number(D.audit.files)} files and replayed ${D.audit.replayed} company runs. It also checked ${number(D.full.independent_drafts)} draft decisions and ${number(D.full.alternative_drafts)} alternative drafts in the full run.</p>`;
+ const changes=Object.entries(D.changes).map(([k,v])=>[D.jobs[k.replace("job","")],v.changed_companies+" / "+v.companies,number(v.different_values+v.only_second+v.only_third),number(v.key_union)]);
+ node("openChanges").innerHTML=`<p class="note">Full submissions from both models, compared by key after normalising group names. Only four companies run every job. Each other company has one assigned job and draft review. A change tells us nothing about its correctness.</p>`+table(["Output","Companies changed","Keys changed","All keys"],changes);
+ historyRows();sync();
+}
+build();
+</script>
+</body>
+</html>

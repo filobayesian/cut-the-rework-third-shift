@@ -1,0 +1,91 @@
+{
+  "train_companies": 14,
+  "distinct_training_titles": 14416,
+  "scope": "All checklist occurrences, including historical, review and inactive rows. Titles are compared with the 14 training companies after case folding and collapsing whitespace. A mapping means the inferred action and object both belong to the public vocabulary. Correctness is unknown.",
+  "results": {
+    "defence": {
+      "companies": 5,
+      "titles": 11515,
+      "new_titles": 9947,
+      "same_mapping": 11515,
+      "second_missing_seed": 7762,
+      "second_mapped": 11515,
+      "second_new_mapped": 9947,
+      "third_missing_seed": 7762,
+      "third_mapped": 11515,
+      "third_new_mapped": 9947
+    },
+    "dev": {
+      "companies": 4,
+      "titles": 11412,
+      "new_titles": 1928,
+      "same_mapping": 11412,
+      "second_missing_seed": 0,
+      "second_mapped": 11412,
+      "second_new_mapped": 1928,
+      "third_missing_seed": 0,
+      "third_mapped": 11412,
+      "third_new_mapped": 1928
+    },
+    "education": {
+      "companies": 4,
+      "titles": 10128,
+      "new_titles": 8732,
+      "same_mapping": 10128,
+      "second_missing_seed": 6710,
+      "second_mapped": 10128,
+      "second_new_mapped": 8732,
+      "third_missing_seed": 6710,
+      "third_mapped": 10128,
+      "third_new_mapped": 8732
+    },
+    "energy": {
+      "companies": 8,
+      "titles": 19862,
+      "new_titles": 16989,
+      "same_mapping": 19862,
+      "second_missing_seed": 13128,
+      "second_mapped": 19862,
+      "second_new_mapped": 16989,
+      "third_missing_seed": 13128,
+      "third_mapped": 19862,
+      "third_new_mapped": 16989
+    },
+    "new_industries": {
+      "companies": 12,
+      "titles": 29990,
+      "new_titles": 25721,
+      "same_mapping": 29990,
+      "second_missing_seed": 19838,
+      "second_mapped": 29990,
+      "second_new_mapped": 25721,
+      "third_missing_seed": 19838,
+      "third_mapped": 29990,
+      "third_new_mapped": 25721
+    },
+    "open_round": {
+      "companies": 18,
+      "titles": 44597,
+      "new_titles": 38321,
+      "same_mapping": 44597,
+      "second_missing_seed": 29635,
+      "second_mapped": 44597,
+      "second_new_mapped": 38321,
+      "third_missing_seed": 29635,
+      "third_mapped": 44597,
+      "third_new_mapped": 38321
+    },
+    "public": {
+      "companies": 1,
+      "titles": 3092,
+      "new_titles": 2653,
+      "same_mapping": 3092,
+      "second_missing_seed": 2035,
+      "second_mapped": 3092,
+      "second_new_mapped": 2653,
+      "third_missing_seed": 2035,
+      "third_mapped": 3092,
+      "third_new_mapped": 2653
+    }
+  }
+}

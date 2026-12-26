@@ -1,0 +1,311 @@
+{
+  "device": "arm64",
+  "os": "Darwin",
+  "python": "3.11.9",
+  "companies": 18,
+  "order": [
+    [
+      "second",
+      "third"
+    ],
+    [
+      "third",
+      "second"
+    ],
+    [
+      "second",
+      "third"
+    ],
+    [
+      "third",
+      "second"
+    ]
+  ],
+  "workers": 1,
+  "arm": "full",
+  "scope": "Local serial CPU wall time and prediction changes. No live labels or official cost.",
+  "second": {
+    "median_batch_seconds": 2.745974,
+    "median_seconds_per_company": 0.152554,
+    "model_bytes": 13401,
+    "model_sha256": "c482d515220f9901a740c8146c8842b43ebbd8e3cec8a0ace429cb0a6266753f",
+    "validated": 18,
+    "runs": [
+      {
+        "batch_seconds": 2.914934,
+        "worker_seconds": {
+          "O01": 0.164047,
+          "O02": 0.10291,
+          "O03": 0.161129,
+          "O04": 0.1542,
+          "O05": 0.077971,
+          "O06": 0.089755,
+          "O07": 0.138627,
+          "O08": 0.098338,
+          "O09": 0.154355,
+          "O10": 0.18215,
+          "O11": 0.154024,
+          "O12": 0.208962,
+          "O13": 0.207377,
+          "O14": 0.151391,
+          "O15": 0.182522,
+          "O16": 0.132351,
+          "O17": 0.170006,
+          "O18": 0.246148
+        },
+        "fingerprint": "8ef53cfb1ba64b96e9f44201845cd0902447905ece9b8f9b65d8f0b081352b24"
+      },
+      {
+        "batch_seconds": 2.800615,
+        "worker_seconds": {
+          "O01": 0.180076,
+          "O02": 0.115305,
+          "O03": 0.163075,
+          "O04": 0.176775,
+          "O05": 0.10244,
+          "O06": 0.085939,
+          "O07": 0.148397,
+          "O08": 0.128613,
+          "O09": 0.129277,
+          "O10": 0.150784,
+          "O11": 0.211732,
+          "O12": 0.188513,
+          "O13": 0.151692,
+          "O14": 0.106306,
+          "O15": 0.173041,
+          "O16": 0.126968,
+          "O17": 0.143651,
+          "O18": 0.184052
+        },
+        "fingerprint": "8ef53cfb1ba64b96e9f44201845cd0902447905ece9b8f9b65d8f0b081352b24"
+      },
+      {
+        "batch_seconds": 2.55604,
+        "worker_seconds": {
+          "O01": 0.176869,
+          "O02": 0.091275,
+          "O03": 0.152376,
+          "O04": 0.157221,
+          "O05": 0.101295,
+          "O06": 0.095128,
+          "O07": 0.133625,
+          "O08": 0.096445,
+          "O09": 0.118432,
+          "O10": 0.132505,
+          "O11": 0.108658,
+          "O12": 0.138285,
+          "O13": 0.152084,
+          "O14": 0.105917,
+          "O15": 0.187292,
+          "O16": 0.116538,
+          "O17": 0.149918,
+          "O18": 0.220365
+        },
+        "fingerprint": "8ef53cfb1ba64b96e9f44201845cd0902447905ece9b8f9b65d8f0b081352b24"
+      },
+      {
+        "batch_seconds": 2.691333,
+        "worker_seconds": {
+          "O01": 0.19829,
+          "O02": 0.093982,
+          "O03": 0.143975,
+          "O04": 0.18308,
+          "O05": 0.089933,
+          "O06": 0.088533,
+          "O07": 0.14601,
+          "O08": 0.099497,
+          "O09": 0.11436,
+          "O10": 0.147891,
+          "O11": 0.109411,
+          "O12": 0.160003,
+          "O13": 0.14619,
+          "O14": 0.11636,
+          "O15": 0.194271,
+          "O16": 0.136981,
+          "O17": 0.165839,
+          "O18": 0.229557
+        },
+        "fingerprint": "8ef53cfb1ba64b96e9f44201845cd0902447905ece9b8f9b65d8f0b081352b24"
+      }
+    ]
+  },
+  "third": {
+    "median_batch_seconds": 2.900378,
+    "median_seconds_per_company": 0.161132,
+    "model_bytes": 14904,
+    "model_sha256": "51b47ffb8003984e7e4bbd921818c7c7452a13e104f170af11c8ed74cf58d5b5",
+    "validated": 18,
+    "runs": [
+      {
+        "batch_seconds": 3.051374,
+        "worker_seconds": {
+          "O01": 0.17886,
+          "O02": 0.138888,
+          "O03": 0.191973,
+          "O04": 0.204815,
+          "O05": 0.137725,
+          "O06": 0.099724,
+          "O07": 0.179526,
+          "O08": 0.094325,
+          "O09": 0.157449,
+          "O10": 0.156562,
+          "O11": 0.098212,
+          "O12": 0.159217,
+          "O13": 0.157835,
+          "O14": 0.128971,
+          "O15": 0.216105,
+          "O16": 0.132626,
+          "O17": 0.158347,
+          "O18": 0.19489
+        },
+        "fingerprint": "2f6b28910d6981e70dfce9a04a0a28024594c52a90cc418978dae78551109703"
+      },
+      {
+        "batch_seconds": 2.954345,
+        "worker_seconds": {
+          "O01": 0.191568,
+          "O02": 0.120222,
+          "O03": 0.171375,
+          "O04": 0.188471,
+          "O05": 0.109043,
+          "O06": 0.103472,
+          "O07": 0.160415,
+          "O08": 0.128123,
+          "O09": 0.118343,
+          "O10": 0.157759,
+          "O11": 0.153229,
+          "O12": 0.229774,
+          "O13": 0.143564,
+          "O14": 0.111408,
+          "O15": 0.19341,
+          "O16": 0.134901,
+          "O17": 0.162403,
+          "O18": 0.220126
+        },
+        "fingerprint": "2f6b28910d6981e70dfce9a04a0a28024594c52a90cc418978dae78551109703"
+      },
+      {
+        "batch_seconds": 2.846411,
+        "worker_seconds": {
+          "O01": 0.172558,
+          "O02": 0.109219,
+          "O03": 0.153809,
+          "O04": 0.167994,
+          "O05": 0.108944,
+          "O06": 0.110474,
+          "O07": 0.148137,
+          "O08": 0.115749,
+          "O09": 0.116865,
+          "O10": 0.149626,
+          "O11": 0.133021,
+          "O12": 0.19194,
+          "O13": 0.152989,
+          "O14": 0.1338,
+          "O15": 0.202546,
+          "O16": 0.126294,
+          "O17": 0.152589,
+          "O18": 0.234777
+        },
+        "fingerprint": "2f6b28910d6981e70dfce9a04a0a28024594c52a90cc418978dae78551109703"
+      },
+      {
+        "batch_seconds": 2.767259,
+        "worker_seconds": {
+          "O01": 0.173624,
+          "O02": 0.114145,
+          "O03": 0.177832,
+          "O04": 0.161083,
+          "O05": 0.134436,
+          "O06": 0.117696,
+          "O07": 0.152077,
+          "O08": 0.100773,
+          "O09": 0.119418,
+          "O10": 0.158003,
+          "O11": 0.119945,
+          "O12": 0.165345,
+          "O13": 0.159425,
+          "O14": 0.108294,
+          "O15": 0.187058,
+          "O16": 0.127682,
+          "O17": 0.156568,
+          "O18": 0.185796
+        },
+        "fingerprint": "2f6b28910d6981e70dfce9a04a0a28024594c52a90cc418978dae78551109703"
+      }
+    ]
+  },
+  "differences": {
+    "job1": {
+      "companies": 4,
+      "changed_companies": 0,
+      "key_union": 7096,
+      "only_second": 0,
+      "only_third": 0,
+      "different_values": 0
+    },
+    "job2": {
+      "companies": 6,
+      "changed_companies": 0,
+      "key_union": 8551,
+      "only_second": 0,
+      "only_third": 0,
+      "different_values": 0
+    },
+    "job3": {
+      "companies": 6,
+      "changed_companies": 0,
+      "key_union": 9298,
+      "only_second": 0,
+      "only_third": 0,
+      "different_values": 0
+    },
+    "job4": {
+      "companies": 6,
+      "changed_companies": 1,
+      "key_union": 2414,
+      "only_second": 0,
+      "only_third": 0,
+      "different_values": 15
+    },
+    "job5": {
+      "companies": 6,
+      "changed_companies": 0,
+      "key_union": 2077,
+      "only_second": 0,
+      "only_third": 0,
+      "different_values": 0
+    },
+    "job6": {
+      "companies": 6,
+      "changed_companies": 0,
+      "key_union": 180,
+      "only_second": 0,
+      "only_third": 0,
+      "different_values": 0
+    },
+    "job7": {
+      "companies": 6,
+      "changed_companies": 3,
+      "key_union": 6,
+      "only_second": 0,
+      "only_third": 0,
+      "different_values": 3
+    },
+    "job8": {
+      "companies": 6,
+      "changed_companies": 0,
+      "key_union": 601,
+      "only_second": 0,
+      "only_third": 0,
+      "different_values": 0
+    },
+    "planted": {
+      "companies": 18,
+      "changed_companies": 1,
+      "key_union": 3060,
+      "only_second": 0,
+      "only_third": 0,
+      "different_values": 1
+    }
+  }
+}

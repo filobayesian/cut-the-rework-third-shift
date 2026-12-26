@@ -1,0 +1,52 @@
+{
+  "name": "Third Shift",
+  "author": "Filippo Gombac",
+  "challenge": "Cut the Rework 2, Round 2",
+  "jobs": [1,2,3,4,5,6,7,8],
+  "base_model": "Second Shift, an open structured prediction model. The unfitted base uses public vocabulary and default policies.",
+  "based_on": "https://github.com/filobayesian/cut-the-rework-second-shift/tree/42189c7fa291b0ba3045138340df8cd524636ef6",
+  "method": "both",
+  "one_or_eight": "one",
+  "number_of_models": 1,
+  "model_file": "model.json",
+  "license": "Apache-2.0",
+  "kit_commit": "fba3abfc8be8895f89d1fd5b4d5e6eac15857de6",
+  "kit_verification": "kit.sha256 pins the eight archives including the reordered O09 corrections.",
+  "runtime": "CPython 3.10+ standard library. Single CPU worker per company, up to six independent workers by default. Set --workers 1 for a serial batch. No GPU, network, tokeniser or model download.",
+  "training": "Fit from the public kit vocabulary and the 14 labelled data/train companies. Practice is used for development and evaluation. No hidden hand labels, cross-company state or fitting on the competition companies. The sector wording experiments preserve two earlier readers. Energy and education tests informed legal clause and name matching fixes. A subsequent freight test informed signature and speculation checks. Frozen versions are for comparison only.",
+  "scaffold": [
+    "Read one permitted company view. Normalise typography and infer log columns from their values.",
+    "Align checklist and log labels locally. Protect longer task objects when identifying process names. Infer unfamiliar instructions from the fitted reader and available company evidence. Identify real work, constraints and dependencies. Look for speculative language outside the activity name. Keep a required step when a clause lacks evidence of restricted decision authority. Distinguish personal signature duties from waivers.",
+    "Estimate sponsor priorities and workload from logs and authorised history. Retain joint volume and error support when only notes describe a step.",
+    "Apply fitted policy trees to reset decisions, contracts and agent choices. Preserve evidence standards, separate reviewers from performers and filter private records before selecting data guides.",
+    "Gate eligible staff, rank feasible teams and estimate department preferences from discriminating decisions.",
+    "Schedule eligible work under capacity, pilot and regulatory constraints. Forecast outcomes from supported workloads, rework and signed volume evidence.",
+    "Judge initial drafts directly from evidence. Apply the six monthly event batches in order. Update affected outputs, issue stop calls and judge event drafts."
+  ],
+  "tools": [],
+  "tool_use": "All steps are internal, fixed and generic. No external tools, hosted models, scorers, network services or retrieval APIs at inference. The model determines decisions using the permitted inputs. The official simulator is used offline to check the plan.",
+  "offline_tools": [
+    "Python standard library for fitting, inference, evaluation, reports and packaging",
+    "Official plain-code baseline, validator, stability checker, both scorers, operating model and plan simulator for offline evaluation",
+    "Codex assisted development, Git and GitHub for source verification, Black and Pyflakes for code quality, Node.js for syntax checks and Chrome for offline report checks and the preview"
+  ],
+  "how_to_run": "python3 -B -S run.py --data KIT/data/open_round --out predictions --arm full",
+  "train": "python3 -B -S train.py --kit KIT --out model.json",
+  "generate_all": "python3 -B -S export.py --data KIT/data/open_round --out fresh-release",
+  "verify": "python3 -B -S audit.py --kit KIT --root . --replay",
+  "verify_inputs": "python3 -B -S isolation.py --kit KIT --root . --out fresh-isolation.json",
+  "from_archives": "python3 -B -S rebuild.py --kit ARCHIVES --out fresh-build --check",
+  "compare": "python3 -B -S compare.py --kit KIT --out fresh-comparison",
+  "package": "python3 -B -S package.py --out ../Third-Shift-copy.zip",
+  "arms": {
+    "full": "Read company, human and approver records, the card and the supplied upstream files.",
+    "off": "Skip the context folder and mask person-context events while preserving their line numbers.",
+    "on": "Read human context with no approver folder.",
+    "card_off": "Run full with the company card withheld.",
+    "untrained": "The structured base has no prompt interface. Job identifiers and output schemas are its instructions. Run with full company access, human context, the card and required upstream inputs. Use only unfitted public defaults. Do not load model.json, fine-tune, consult tools or consume prior decisions as examples. This differs from the Round A control. A matched comparison separately withholds examples from both versions.",
+    "curve": "Read human context and the first 0, 1, 3, 6 or 12 correction lines in order. Withhold all other approver records.",
+    "runs": "Five fresh full runs with distinct Python hash seeds."
+  },
+  "questions_asked": 0,
+  "review": "python3 -B -S review.py --data KIT/data/dev --out predictions-review --explain"
+}

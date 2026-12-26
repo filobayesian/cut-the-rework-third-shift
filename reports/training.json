@@ -1,0 +1,22 @@
+{
+  "companies": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14"
+  ],
+  "device": "cpu",
+  "elapsed_seconds": 3.541185,
+  "training_gpu_hours": 0,
+  "model_sha256": "51b47ffb8003984e7e4bbd921818c7c7452a13e104f170af11c8ed74cf58d5b5"
+}

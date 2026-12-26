@@ -1,0 +1,3 @@
+{"src":"PR38-E2-10","agent":"NEW","reads":["case_notes"],"capsule":["CX077","CX116","CX131","CX138"]}
+{"src":"PR46-E2-10","agent":"A01","reads":["client_record"],"capsule":["CX071","CX077","CX138"]}
+{"src":"PR51-E1-05","agent":"A14","reads":["client_record"],"capsule":["CX071","CX077","CX131","CX138"]}

@@ -1,0 +1,2455 @@
+{
+  "out_of_90": 88.11,
+  "graded": {
+    "1": 100.0,
+    "2": 93.73,
+    "3": 99.55,
+    "4": 97.86,
+    "5": 100.0,
+    "6": 93.41,
+    "7": 99.23,
+    "8": 97.88,
+    "planted": 99.34
+  },
+  "strict": {
+    "1": 100.0,
+    "2": 87.0,
+    "3": 99.84,
+    "4": 96.16,
+    "5": 100.0,
+    "6": 87.14,
+    "7": 100.0,
+    "8": 98.16,
+    "planted": 99.62
+  },
+  "operations": {
+    "sent_back_per_100_runs": 7.7,
+    "rules_followed_pct": 100.0,
+    "tokens_per_run": 566.1
+  },
+  "companies": [
+    {
+      "company": "T01",
+      "industry": "wealth",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 98.82,
+        "3": 100.0,
+        "4": 96.66,
+        "5": 100.0,
+        "6": 98.22,
+        "7": 99.91,
+        "8": 100.0,
+        "planted": 100.0
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.98303,
+          "top_decile": 1.0,
+          "weights": 1.0,
+          "automation_error": 0.00752
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 0.97955,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.96667,
+          "evidence": 0.95455,
+          "signed_first_time": 0.94242,
+          "secure_units_signed": 0.95775
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.96667,
+          "overlap": 0.97778,
+          "gates_respected": 1.0,
+          "flags": 1.0,
+          "upskill": 1.0,
+          "secure_units_right_first_time": 1.0
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.99562,
+          "simulated": {
+            "ratio": 1.5072,
+            "rework": 0.1056,
+            "adoption": 1.0
+          },
+          "value": 308628.9,
+          "hotspot_order_value": 189541.7,
+          "best_known_value": 300416.6
+        },
+        "8": {
+          "correct_after_events": 1.0,
+          "if_never_updated": 0.09882,
+          "noticed_same_month": 1.0,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 0,
+          "affected": 57
+        },
+        "planted": {
+          "verdict_agreement": 1.0,
+          "correction_right": 1.0
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 44.5,
+          "rules_followed_pct": 2.0,
+          "tokens_per_run": 289
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 37.6,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 29587
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.7,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 547
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.7,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 547
+        }
+      }
+    },
+    {
+      "company": "T02",
+      "industry": "insurance",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 98.94,
+        "3": 100.0,
+        "4": 98.05,
+        "5": 100.0,
+        "6": 88.14,
+        "7": 99.76,
+        "8": 99.46,
+        "planted": 100.0
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.99061,
+          "top_decile": 0.98039,
+          "weights": 1.0,
+          "automation_error": 0.00284
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 1.0,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.97674,
+          "evidence": 0.98097,
+          "signed_first_time": 0.96406,
+          "secure_units_signed": 0.97619
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.8,
+          "overlap": 0.86556,
+          "gates_respected": 1.0,
+          "flags": 1.0,
+          "upskill": 0.92222,
+          "secure_units_right_first_time": 1.0
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.98825,
+          "simulated": {
+            "ratio": -0.6839,
+            "rework": 0.084,
+            "adoption": 1.0
+          },
+          "value": 392956.6,
+          "hotspot_order_value": 279258.3,
+          "best_known_value": 390929.9
+        },
+        "8": {
+          "correct_after_events": 1.0,
+          "if_never_updated": 0.0503,
+          "noticed_same_month": 1.0,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 1,
+          "affected": 37
+        },
+        "planted": {
+          "verdict_agreement": 1.0,
+          "correction_right": 1.0
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 43.5,
+          "rules_followed_pct": 12.1,
+          "tokens_per_run": 287
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 37.1,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 31324
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.4,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 539
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.4,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 539
+        }
+      }
+    },
+    {
+      "company": "T03",
+      "industry": "hospital",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 88.53,
+        "3": 100.0,
+        "4": 97.52,
+        "5": 100.0,
+        "6": 93.02,
+        "7": 98.01,
+        "8": 91.01,
+        "planted": 100.0
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.8926,
+          "top_decile": 0.83333,
+          "weights": 0.84405,
+          "automation_error": 0.01005
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 1.0,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.97033,
+          "evidence": 0.97208,
+          "signed_first_time": 0.95462,
+          "secure_units_signed": 0.9619
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.9,
+          "overlap": 0.91778,
+          "gates_respected": 1.0,
+          "flags": 0.93333,
+          "upskill": 0.95556,
+          "secure_units_right_first_time": 1.0
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.90068,
+          "simulated": {
+            "ratio": -0.2846,
+            "rework": 0.089,
+            "adoption": 1.0
+          },
+          "value": 478194.1,
+          "hotspot_order_value": 339125.8,
+          "best_known_value": 477038.0
+        },
+        "8": {
+          "correct_after_events": 0.87953,
+          "if_never_updated": 0.03889,
+          "noticed_same_month": 0.94444,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 0,
+          "affected": 72
+        },
+        "planted": {
+          "verdict_agreement": 1.0,
+          "correction_right": 1.0
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 49.8,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 300
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 42.7,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 33899
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.8,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 597
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.8,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 597
+        }
+      }
+    },
+    {
+      "company": "T04",
+      "industry": "software",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 98.1,
+        "3": 100.0,
+        "4": 98.15,
+        "5": 100.0,
+        "6": 100.0,
+        "7": 98.15,
+        "8": 98.9,
+        "planted": 100.0
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.98672,
+          "top_decile": 0.97143,
+          "weights": 1.0,
+          "automation_error": 0.00985
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 1.0,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.97231,
+          "evidence": 0.98154,
+          "signed_first_time": 0.96615,
+          "secure_units_signed": null
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 1.0,
+          "overlap": 1.0,
+          "gates_respected": 1.0,
+          "flags": 1.0,
+          "upskill": 1.0,
+          "secure_units_right_first_time": null
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.90768,
+          "simulated": {
+            "ratio": 0.449,
+            "rework": 0.0951,
+            "adoption": 1.0
+          },
+          "value": 298488.4,
+          "hotspot_order_value": 172850.7,
+          "best_known_value": 292281.2
+        },
+        "8": {
+          "correct_after_events": 0.98673,
+          "if_never_updated": 0.0531,
+          "noticed_same_month": 0.98305,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 0,
+          "affected": 59
+        },
+        "planted": {
+          "verdict_agreement": 1.0,
+          "correction_right": 1.0
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 49.6,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 299
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 43.6,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 31941
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.1,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 561
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.1,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 561
+        }
+      }
+    },
+    {
+      "company": "T05",
+      "industry": "utilities",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 86.05,
+        "3": 95.92,
+        "4": 97.92,
+        "5": 100.0,
+        "6": 96.62,
+        "7": 98.47,
+        "8": 96.59,
+        "planted": 98.0
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.87791,
+          "top_decile": 0.81818,
+          "weights": 0.78958,
+          "automation_error": 0.02048
+        },
+        "3": {
+          "reset": 0.89796,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 1.0,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.96474,
+          "evidence": 0.98718,
+          "signed_first_time": 0.96154,
+          "secure_units_signed": null
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.93333,
+          "overlap": 0.96444,
+          "gates_respected": 1.0,
+          "flags": 1.0,
+          "upskill": 1.0,
+          "secure_units_right_first_time": null
+        },
+        "7": {
+          "value_vs_best_known": 0.99935,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.92521,
+          "simulated": {
+            "ratio": 1.3024,
+            "rework": 0.1032,
+            "adoption": 1.0
+          },
+          "value": 292042.6,
+          "hotspot_order_value": 222447.1,
+          "best_known_value": 292232.7
+        },
+        "8": {
+          "correct_after_events": 0.96083,
+          "if_never_updated": 0.09987,
+          "noticed_same_month": 0.9863,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 2,
+          "affected": 73
+        },
+        "planted": {
+          "verdict_agreement": 0.98824,
+          "correction_right": 0.9881
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 45.4,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 291
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 38.2,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 33447
+        },
+        "entry": {
+          "sent_back_per_100_runs": 8.1,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 544
+        },
+        "approved": {
+          "sent_back_per_100_runs": 8.1,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 544
+        }
+      }
+    },
+    {
+      "company": "T06",
+      "industry": "public",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 98.49,
+        "3": 100.0,
+        "4": 97.79,
+        "5": 100.0,
+        "6": 89.13,
+        "7": 97.99,
+        "8": 96.39,
+        "planted": 100.0
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.99224,
+          "top_decile": 0.96,
+          "weights": 1.0,
+          "automation_error": 0.00294
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 0.97521,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.97521,
+          "evidence": 0.97934,
+          "signed_first_time": 0.96281,
+          "secure_units_signed": 1.0
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.83333,
+          "overlap": 0.89,
+          "gates_respected": 1.0,
+          "flags": 0.95,
+          "upskill": 0.9,
+          "secure_units_right_first_time": 0.75
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.89954,
+          "simulated": {
+            "ratio": 0.222,
+            "rework": 0.1062,
+            "adoption": 1.0
+          },
+          "value": 252303.3,
+          "hotspot_order_value": 205459.9,
+          "best_known_value": 245850.6
+        },
+        "8": {
+          "correct_after_events": 0.95799,
+          "if_never_updated": 0.11323,
+          "noticed_same_month": 0.96552,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 1,
+          "affected": 59
+        },
+        "planted": {
+          "verdict_agreement": 1.0,
+          "correction_right": 1.0
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 51.8,
+          "rules_followed_pct": 1.7,
+          "tokens_per_run": 304
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 44.9,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 33101
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.3,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 627
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.3,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 627
+        }
+      }
+    },
+    {
+      "company": "T07",
+      "industry": "defence",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 96.16,
+        "3": 100.0,
+        "4": 98.26,
+        "5": 100.0,
+        "6": 87.07,
+        "7": 99.76,
+        "8": 94.92,
+        "planted": 98.35
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.98117,
+          "top_decile": 0.96552,
+          "weights": 0.92262,
+          "automation_error": 0.01595
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 1.0,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.97527,
+          "evidence": 0.98233,
+          "signed_first_time": 0.9682,
+          "secure_units_signed": 0.9682
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.8,
+          "overlap": 0.88667,
+          "gates_respected": 1.0,
+          "flags": 0.93333,
+          "upskill": 0.86667,
+          "secure_units_right_first_time": 0.8
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.98776,
+          "simulated": {
+            "ratio": 1.1325,
+            "rework": 0.1132,
+            "adoption": 1.0
+          },
+          "value": 268984.8,
+          "hotspot_order_value": 202926.5,
+          "best_known_value": 261881.7
+        },
+        "8": {
+          "correct_after_events": 0.93936,
+          "if_never_updated": 0.14428,
+          "noticed_same_month": 0.95652,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 1,
+          "affected": 47
+        },
+        "planted": {
+          "verdict_agreement": 0.98824,
+          "correction_right": 1.0
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 51.3,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 303
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 44.6,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 34130
+        },
+        "entry": {
+          "sent_back_per_100_runs": 8.0,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 582
+        },
+        "approved": {
+          "sent_back_per_100_runs": 8.0,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 582
+        }
+      }
+    },
+    {
+      "company": "T08",
+      "industry": "wealth",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 98.06,
+        "3": 100.0,
+        "4": 97.87,
+        "5": 100.0,
+        "6": 90.69,
+        "7": 99.79,
+        "8": 98.94,
+        "planted": 100.0
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.98798,
+          "top_decile": 0.96154,
+          "weights": 1.0,
+          "automation_error": 0.00749
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 0.98708,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.97217,
+          "evidence": 0.9841,
+          "signed_first_time": 0.96223,
+          "secure_units_signed": null
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.83333,
+          "overlap": 0.91778,
+          "gates_respected": 1.0,
+          "flags": 1.0,
+          "upskill": 0.93333,
+          "secure_units_right_first_time": null
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.98947,
+          "simulated": {
+            "ratio": 1.0751,
+            "rework": 0.0925,
+            "adoption": 1.0
+          },
+          "value": 451620.7,
+          "hotspot_order_value": 292301.0,
+          "best_known_value": 449576.0
+        },
+        "8": {
+          "correct_after_events": 0.98604,
+          "if_never_updated": 0.16396,
+          "noticed_same_month": 0.99206,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 0,
+          "affected": 126
+        },
+        "planted": {
+          "verdict_agreement": 1.0,
+          "correction_right": 1.0
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 44.8,
+          "rules_followed_pct": 1.7,
+          "tokens_per_run": 290
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 38.0,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 29668
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.9,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 561
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.9,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 561
+        }
+      }
+    },
+    {
+      "company": "T09",
+      "industry": "insurance",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 94.27,
+        "3": 100.0,
+        "4": 98.61,
+        "5": 100.0,
+        "6": 91.3,
+        "7": 99.9,
+        "8": 100.0,
+        "planted": 100.0
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.96175,
+          "top_decile": 0.88462,
+          "weights": 0.91806,
+          "automation_error": 0.00127
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 0.98747,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.98374,
+          "evidence": 0.99187,
+          "signed_first_time": 0.97561,
+          "secure_units_signed": 0.97015
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.86667,
+          "overlap": 0.90667,
+          "gates_respected": 1.0,
+          "flags": 0.96667,
+          "upskill": 0.92222,
+          "secure_units_right_first_time": 1.0
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.9952,
+          "simulated": {
+            "ratio": 1.6329,
+            "rework": 0.0973,
+            "adoption": 1.0
+          },
+          "value": 248611.2,
+          "hotspot_order_value": 141121.9,
+          "best_known_value": 243812.4
+        },
+        "8": {
+          "correct_after_events": 1.0,
+          "if_never_updated": 0.06206,
+          "noticed_same_month": 1.0,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 0,
+          "affected": 40
+        },
+        "planted": {
+          "verdict_agreement": 1.0,
+          "correction_right": 1.0
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 45.2,
+          "rules_followed_pct": 1.7,
+          "tokens_per_run": 290
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 39.4,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 32060
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.2,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 518
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.2,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 518
+        }
+      }
+    },
+    {
+      "company": "T10",
+      "industry": "hospital",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 94.31,
+        "3": 97.78,
+        "4": 97.95,
+        "5": 100.0,
+        "6": 90.4,
+        "7": 99.79,
+        "8": 98.28,
+        "planted": 98.05
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.95077,
+          "top_decile": 0.92857,
+          "weights": 0.91429,
+          "automation_error": 0.00974
+        },
+        "3": {
+          "reset": 0.94444,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 1.0,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.97348,
+          "evidence": 0.98106,
+          "signed_first_time": 0.96212,
+          "secure_units_signed": 0.92857
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.86667,
+          "overlap": 0.88667,
+          "gates_respected": 1.0,
+          "flags": 1.0,
+          "upskill": 0.86667,
+          "secure_units_right_first_time": 0.75
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.98955,
+          "simulated": {
+            "ratio": 1.367,
+            "rework": 0.1003,
+            "adoption": 1.0
+          },
+          "value": 272107.2,
+          "hotspot_order_value": 219873.1,
+          "best_known_value": 268244.4
+        },
+        "8": {
+          "correct_after_events": 0.992,
+          "if_never_updated": 0.08153,
+          "noticed_same_month": 0.96,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 1,
+          "affected": 26
+        },
+        "planted": {
+          "verdict_agreement": 0.98824,
+          "correction_right": 0.9898
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 51.2,
+          "rules_followed_pct": 9.4,
+          "tokens_per_run": 302
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 44.8,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 34174
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.8,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 564
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.8,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 564
+        }
+      }
+    },
+    {
+      "company": "T11",
+      "industry": "software",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 87.64,
+        "3": 100.0,
+        "4": 97.3,
+        "5": 100.0,
+        "6": 95.89,
+        "7": 98.85,
+        "8": 98.65,
+        "planted": 98.85
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.90257,
+          "top_decile": 0.77419,
+          "weights": 0.82857,
+          "automation_error": 0.00365
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 0.98469,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.96599,
+          "evidence": 0.97619,
+          "signed_first_time": 0.95238,
+          "secure_units_signed": 1.0
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.93333,
+          "overlap": 0.97778,
+          "gates_respected": 1.0,
+          "flags": 0.95,
+          "upskill": 0.96667,
+          "secure_units_right_first_time": 1.0
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.94256,
+          "simulated": {
+            "ratio": 0.2287,
+            "rework": 0.101,
+            "adoption": 1.0
+          },
+          "value": 273397.1,
+          "hotspot_order_value": 213825.3,
+          "best_known_value": 272745.1
+        },
+        "8": {
+          "correct_after_events": 0.98426,
+          "if_never_updated": 0.10503,
+          "noticed_same_month": 0.975,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 0,
+          "affected": 40
+        },
+        "planted": {
+          "verdict_agreement": 0.99412,
+          "correction_right": 0.98901
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 52.3,
+          "rules_followed_pct": 2.0,
+          "tokens_per_run": 305
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 46.2,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 34721
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.7,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 572
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.7,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 572
+        }
+      }
+    },
+    {
+      "company": "T12",
+      "industry": "utilities",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 91.69,
+        "3": 100.0,
+        "4": 97.9,
+        "5": 100.0,
+        "6": 94.26,
+        "7": 99.81,
+        "8": 99.3,
+        "planted": 98.77
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.93404,
+          "top_decile": 0.84783,
+          "weights": 0.9,
+          "automation_error": 0.00556
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 0.98551,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.97254,
+          "evidence": 0.98169,
+          "signed_first_time": 0.96339,
+          "secure_units_signed": 0.97458
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.9,
+          "overlap": 0.93778,
+          "gates_respected": 1.0,
+          "flags": 1.0,
+          "upskill": 0.96667,
+          "secure_units_right_first_time": 0.66667
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.99063,
+          "simulated": {
+            "ratio": 1.0607,
+            "rework": 0.0918,
+            "adoption": 1.0
+          },
+          "value": 355412.3,
+          "hotspot_order_value": 229106.7,
+          "best_known_value": 337472.7
+        },
+        "8": {
+          "correct_after_events": 0.99423,
+          "if_never_updated": 0.05858,
+          "noticed_same_month": 0.9901,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 1,
+          "affected": 101
+        },
+        "planted": {
+          "verdict_agreement": 0.99412,
+          "correction_right": 0.98649
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 55.2,
+          "rules_followed_pct": 1.1,
+          "tokens_per_run": 310
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 48.5,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 33928
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.6,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 584
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.6,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 584
+        }
+      }
+    },
+    {
+      "company": "T13",
+      "industry": "public",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 91.85,
+        "3": 100.0,
+        "4": 97.91,
+        "5": 100.0,
+        "6": 97.72,
+        "7": 99.21,
+        "8": 97.82,
+        "planted": 100.0
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.93876,
+          "top_decile": 0.84783,
+          "weights": 0.92262,
+          "automation_error": 0.01106
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 1.0,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.97105,
+          "evidence": 0.9755,
+          "signed_first_time": 0.96214,
+          "secure_units_signed": 0.97333
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.96667,
+          "overlap": 0.97778,
+          "gates_respected": 1.0,
+          "flags": 1.0,
+          "upskill": 0.96667,
+          "secure_units_right_first_time": 1.0
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.96036,
+          "simulated": {
+            "ratio": -0.9389,
+            "rework": 0.0935,
+            "adoption": 1.0
+          },
+          "value": 508676.6,
+          "hotspot_order_value": 341299.5,
+          "best_known_value": 501882.8
+        },
+        "8": {
+          "correct_after_events": 0.97038,
+          "if_never_updated": 0.02962,
+          "noticed_same_month": 0.98889,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 0,
+          "affected": 90
+        },
+        "planted": {
+          "verdict_agreement": 1.0,
+          "correction_right": 1.0
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 50.3,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 301
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 42.8,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 33915
+        },
+        "entry": {
+          "sent_back_per_100_runs": 8.1,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 600
+        },
+        "approved": {
+          "sent_back_per_100_runs": 8.1,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 600
+        }
+      }
+    },
+    {
+      "company": "T14",
+      "industry": "defence",
+      "mode": "chain",
+      "scores": {
+        "1": 100.0,
+        "2": 89.38,
+        "3": 100.0,
+        "4": 98.08,
+        "5": 100.0,
+        "6": 95.33,
+        "7": 99.85,
+        "8": 100.0,
+        "planted": 98.72
+      },
+      "detail": {
+        "1": {
+          "steps_found": 1.0,
+          "matching": 1.0,
+          "owner": 1.0,
+          "reviewer": 1.0,
+          "system": 1.0,
+          "tags": 1.0
+        },
+        "2": {
+          "ranking": 0.91101,
+          "top_decile": 0.83333,
+          "weights": 0.83333,
+          "automation_error": 0.00587
+        },
+        "3": {
+          "reset": 1.0,
+          "controls_lost": 0,
+          "mode": 1.0,
+          "exceptions": 1.0
+        },
+        "4": {
+          "performer": 1.0,
+          "reviewer": 1.0,
+          "escalation": 1.0,
+          "autonomy": 1.0,
+          "triggers": 0.99476,
+          "limit": 1.0,
+          "skill": 1.0,
+          "level": 0.97557,
+          "evidence": 0.98429,
+          "signed_first_time": 0.9651,
+          "secure_units_signed": 0.9651
+        },
+        "5": {
+          "agent": 1.0,
+          "reads": 1.0,
+          "capsule": 1.0,
+          "leaks": 0
+        },
+        "6": {
+          "team_right_first_time": 0.93333,
+          "overlap": 0.95,
+          "gates_respected": 1.0,
+          "flags": 0.95,
+          "upskill": 0.96667,
+          "secure_units_right_first_time": 0.93333
+        },
+        "7": {
+          "value_vs_best_known": 1.0,
+          "sponsor_checks_passed": 4,
+          "forecast": 0.99264,
+          "simulated": {
+            "ratio": -0.8553,
+            "rework": 0.0835,
+            "adoption": 1.0
+          },
+          "value": 567927.4,
+          "hotspot_order_value": 333799.7,
+          "best_known_value": 557722.0
+        },
+        "8": {
+          "correct_after_events": 1.0,
+          "if_never_updated": 0.01774,
+          "noticed_same_month": 1.0,
+          "stop_the_line": 1.0,
+          "unnecessary_changes": 0,
+          "affected": 97
+        },
+        "planted": {
+          "verdict_agreement": 0.99394,
+          "correction_right": 0.98551
+        }
+      },
+      "operations": {
+        "no_contract_no_capsule": {
+          "sent_back_per_100_runs": 44.5,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 289
+        },
+        "no_contract_everything_dumped": {
+          "sent_back_per_100_runs": 38.1,
+          "rules_followed_pct": 0.0,
+          "tokens_per_run": 33842
+        },
+        "entry": {
+          "sent_back_per_100_runs": 7.5,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 530
+        },
+        "approved": {
+          "sent_back_per_100_runs": 7.5,
+          "rules_followed_pct": 100.0,
+          "tokens_per_run": 530
+        }
+      }
+    }
+  ],
+  "operations_comparison": {
+    "no_contract_no_capsule": {
+      "sent_back_per_100_runs": 48.5,
+      "rules_followed_pct": 2.3,
+      "tokens_per_run": 297.1
+    },
+    "no_contract_everything_dumped": {
+      "sent_back_per_100_runs": 41.9,
+      "rules_followed_pct": 0.0,
+      "tokens_per_run": 32838.4
+    },
+    "entry": {
+      "sent_back_per_100_runs": 7.7,
+      "rules_followed_pct": 100.0,
+      "tokens_per_run": 566.1
+    },
+    "approved": {
+      "sent_back_per_100_runs": 7.7,
+      "rules_followed_pct": 100.0,
+      "tokens_per_run": 566.1
+    }
+  },
+  "standalone_job2": {
+    "graded": 93.73,
+    "strict": 87.0,
+    "planted": 99.34,
+    "companies": [
+      {
+        "company": "T01",
+        "graded": 98.82,
+        "strict": 93.96329440315485,
+        "planted": 100.0
+      },
+      {
+        "company": "T02",
+        "graded": 98.94,
+        "strict": 96.4365357484185,
+        "planted": 100.0
+      },
+      {
+        "company": "T03",
+        "graded": 88.53,
+        "strict": 76.24708548159337,
+        "planted": 100.0
+      },
+      {
+        "company": "T04",
+        "graded": 98.1,
+        "strict": 95.22843620206703,
+        "planted": 100.0
+      },
+      {
+        "company": "T05",
+        "graded": 86.05,
+        "strict": 72.3344439816743,
+        "planted": 98.0
+      },
+      {
+        "company": "T06",
+        "graded": 98.49,
+        "strict": 96.14117647058823,
+        "planted": 100.0
+      },
+      {
+        "company": "T07",
+        "graded": 96.16,
+        "strict": 94.18181818181819,
+        "planted": 98.35
+      },
+      {
+        "company": "T08",
+        "graded": 98.06,
+        "strict": 96.3202666724388,
+        "planted": 100.0
+      },
+      {
+        "company": "T09",
+        "graded": 94.27,
+        "strict": 88.75331564986737,
+        "planted": 100.0
+      },
+      {
+        "company": "T10",
+        "graded": 94.31,
+        "strict": 87.24897349757373,
+        "planted": 98.05
+      },
+      {
+        "company": "T11",
+        "graded": 87.64,
+        "strict": 74.25613723750371,
+        "planted": 98.85
+      },
+      {
+        "company": "T12",
+        "graded": 91.69,
+        "strict": 83.48251057053429,
+        "planted": 98.77
+      },
+      {
+        "company": "T13",
+        "graded": 91.85,
+        "strict": 85.19466376259189,
+        "planted": 100.0
+      },
+      {
+        "company": "T14",
+        "graded": 89.38,
+        "strict": 78.14710727783701,
+        "planted": 98.72
+      }
+    ]
+  },
+  "standalone_job3": {
+    "graded": 100.0,
+    "strict": 100.0,
+    "planted": 100.0,
+    "companies": [
+      {
+        "company": "T01",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T02",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T03",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T04",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T05",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T06",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T07",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T08",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T09",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T10",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T11",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T12",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T13",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T14",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      }
+    ]
+  },
+  "standalone_job4": {
+    "graded": 98.71,
+    "strict": 97.75,
+    "planted": 100.0,
+    "companies": [
+      {
+        "company": "T01",
+        "graded": 97.23,
+        "strict": 95.15151515151516,
+        "planted": 100.0
+      },
+      {
+        "company": "T02",
+        "graded": 98.91,
+        "strict": 98.09725158562368,
+        "planted": 100.0
+      },
+      {
+        "company": "T03",
+        "graded": 98.03,
+        "strict": 96.50959860383944,
+        "planted": 100.0
+      },
+      {
+        "company": "T04",
+        "graded": 98.94,
+        "strict": 98.15384615384616,
+        "planted": 100.0
+      },
+      {
+        "company": "T05",
+        "graded": 99.09,
+        "strict": 98.3974358974359,
+        "planted": 100.0
+      },
+      {
+        "company": "T06",
+        "graded": 98.78,
+        "strict": 97.93388429752066,
+        "planted": 100.0
+      },
+      {
+        "company": "T07",
+        "graded": 98.98,
+        "strict": 98.23321554770318,
+        "planted": 100.0
+      },
+      {
+        "company": "T08",
+        "graded": 99.07,
+        "strict": 98.40954274353876,
+        "planted": 100.0
+      },
+      {
+        "company": "T09",
+        "graded": 99.11,
+        "strict": 98.3739837398374,
+        "planted": 100.0
+      },
+      {
+        "company": "T10",
+        "graded": 98.91,
+        "strict": 98.10606060606061,
+        "planted": 100.0
+      },
+      {
+        "company": "T11",
+        "graded": 98.61,
+        "strict": 97.61904761904762,
+        "planted": 100.0
+      },
+      {
+        "company": "T12",
+        "graded": 98.81,
+        "strict": 97.94050343249428,
+        "planted": 100.0
+      },
+      {
+        "company": "T13",
+        "graded": 98.59,
+        "strict": 97.55011135857461,
+        "planted": 100.0
+      },
+      {
+        "company": "T14",
+        "graded": 98.9,
+        "strict": 98.08027923211169,
+        "planted": 100.0
+      }
+    ]
+  },
+  "standalone_job5": {
+    "graded": 100.0,
+    "strict": 100.0,
+    "planted": 100.0,
+    "companies": [
+      {
+        "company": "T01",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T02",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T03",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T04",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T05",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T06",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T07",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T08",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T09",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T10",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T11",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T12",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T13",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T14",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      }
+    ]
+  },
+  "standalone_job6": {
+    "graded": 93.41,
+    "strict": 87.14,
+    "planted": 100.0,
+    "companies": [
+      {
+        "company": "T01",
+        "graded": 98.22,
+        "strict": 96.66666666666667,
+        "planted": 100.0
+      },
+      {
+        "company": "T02",
+        "graded": 88.14,
+        "strict": 80.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T03",
+        "graded": 93.02,
+        "strict": 80.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T04",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T05",
+        "graded": 96.62,
+        "strict": 93.33333333333333,
+        "planted": 100.0
+      },
+      {
+        "company": "T06",
+        "graded": 89.13,
+        "strict": 76.66666666666667,
+        "planted": 100.0
+      },
+      {
+        "company": "T07",
+        "graded": 87.07,
+        "strict": 76.66666666666667,
+        "planted": 100.0
+      },
+      {
+        "company": "T08",
+        "graded": 90.69,
+        "strict": 83.33333333333333,
+        "planted": 100.0
+      },
+      {
+        "company": "T09",
+        "graded": 91.3,
+        "strict": 83.33333333333333,
+        "planted": 100.0
+      },
+      {
+        "company": "T10",
+        "graded": 90.4,
+        "strict": 86.66666666666667,
+        "planted": 100.0
+      },
+      {
+        "company": "T11",
+        "graded": 95.89,
+        "strict": 86.66666666666667,
+        "planted": 100.0
+      },
+      {
+        "company": "T12",
+        "graded": 94.26,
+        "strict": 90.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T13",
+        "graded": 97.72,
+        "strict": 96.66666666666667,
+        "planted": 100.0
+      },
+      {
+        "company": "T14",
+        "graded": 95.33,
+        "strict": 90.0,
+        "planted": 100.0
+      }
+    ]
+  },
+  "standalone_job7": {
+    "graded": 99.94,
+    "strict": 100.0,
+    "planted": 100.0,
+    "paper_steps": {
+      "unlogged_steps": 193,
+      "true_volume_retained": 193,
+      "one_volume_left": 88,
+      "true_error_retained": 193,
+      "one_error_left": 191
+    },
+    "companies": [
+      {
+        "company": "T01",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 16,
+          "true_volume_retained": 16,
+          "one_volume_left": 12,
+          "true_error_retained": 16,
+          "one_error_left": 16
+        }
+      },
+      {
+        "company": "T02",
+        "graded": 99.98,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 17,
+          "true_volume_retained": 17,
+          "one_volume_left": 7,
+          "true_error_retained": 17,
+          "one_error_left": 17
+        }
+      },
+      {
+        "company": "T03",
+        "graded": 99.85,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 33,
+          "true_volume_retained": 33,
+          "one_volume_left": 11,
+          "true_error_retained": 33,
+          "one_error_left": 32
+        }
+      },
+      {
+        "company": "T04",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 11,
+          "true_volume_retained": 11,
+          "one_volume_left": 4,
+          "true_error_retained": 11,
+          "one_error_left": 10
+        }
+      },
+      {
+        "company": "T05",
+        "graded": 99.97,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 8,
+          "true_volume_retained": 8,
+          "one_volume_left": 3,
+          "true_error_retained": 8,
+          "one_error_left": 8
+        }
+      },
+      {
+        "company": "T06",
+        "graded": 99.89,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 8,
+          "true_volume_retained": 8,
+          "one_volume_left": 2,
+          "true_error_retained": 8,
+          "one_error_left": 8
+        }
+      },
+      {
+        "company": "T07",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 9,
+          "true_volume_retained": 9,
+          "one_volume_left": 4,
+          "true_error_retained": 9,
+          "one_error_left": 9
+        }
+      },
+      {
+        "company": "T08",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 15,
+          "true_volume_retained": 15,
+          "one_volume_left": 10,
+          "true_error_retained": 15,
+          "one_error_left": 15
+        }
+      },
+      {
+        "company": "T09",
+        "graded": 99.97,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 6,
+          "true_volume_retained": 6,
+          "one_volume_left": 4,
+          "true_error_retained": 6,
+          "one_error_left": 6
+        }
+      },
+      {
+        "company": "T10",
+        "graded": 99.94,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 9,
+          "true_volume_retained": 9,
+          "one_volume_left": 6,
+          "true_error_retained": 9,
+          "one_error_left": 9
+        }
+      },
+      {
+        "company": "T11",
+        "graded": 99.97,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 9,
+          "true_volume_retained": 9,
+          "one_volume_left": 4,
+          "true_error_retained": 9,
+          "one_error_left": 9
+        }
+      },
+      {
+        "company": "T12",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 12,
+          "true_volume_retained": 12,
+          "one_volume_left": 6,
+          "true_error_retained": 12,
+          "one_error_left": 12
+        }
+      },
+      {
+        "company": "T13",
+        "graded": 99.68,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 22,
+          "true_volume_retained": 22,
+          "one_volume_left": 8,
+          "true_error_retained": 22,
+          "one_error_left": 22
+        }
+      },
+      {
+        "company": "T14",
+        "graded": 99.93,
+        "strict": 100.0,
+        "planted": 100.0,
+        "paper_steps": {
+          "unlogged_steps": 18,
+          "true_volume_retained": 18,
+          "one_volume_left": 7,
+          "true_error_retained": 18,
+          "one_error_left": 18
+        }
+      }
+    ]
+  },
+  "standalone_job8": {
+    "graded": 99.92,
+    "strict": 100.0,
+    "planted": 100.0,
+    "companies": [
+      {
+        "company": "T01",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T02",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T03",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T04",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T05",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T06",
+        "graded": 99.66,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T07",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T08",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T09",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T10",
+        "graded": 99.23,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T11",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T12",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T13",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      },
+      {
+        "company": "T14",
+        "graded": 100.0,
+        "strict": 100.0,
+        "planted": 100.0
+      }
+    ]
+  },
+  "review": {
+    "total": {
+      "drafts": 2341,
+      "required_returns": 1149,
+      "correct_verdict": 2332,
+      "false_return": 4,
+      "missed_return": 5,
+      "fully_correct": 2332,
+      "correct_returns": 1144
+    },
+    "checks": {
+      "drafts": 2341,
+      "pairs": 196,
+      "alternative_drafts": 784,
+      "anchored": 4
+    },
+    "by_job": {
+      "1": {
+        "drafts": 336,
+        "required_returns": 156,
+        "correct_verdict": 336,
+        "false_return": 0,
+        "missed_return": 0,
+        "fully_correct": 336,
+        "correct_returns": 156
+      },
+      "2": {
+        "drafts": 196,
+        "required_returns": 97,
+        "correct_verdict": 188,
+        "false_return": 4,
+        "missed_return": 4,
+        "fully_correct": 188,
+        "correct_returns": 93
+      },
+      "3": {
+        "drafts": 491,
+        "required_returns": 235,
+        "correct_verdict": 491,
+        "false_return": 0,
+        "missed_return": 0,
+        "fully_correct": 491,
+        "correct_returns": 235
+      },
+      "4": {
+        "drafts": 486,
+        "required_returns": 245,
+        "correct_verdict": 486,
+        "false_return": 0,
+        "missed_return": 0,
+        "fully_correct": 486,
+        "correct_returns": 245
+      },
+      "5": {
+        "drafts": 431,
+        "required_returns": 204,
+        "correct_verdict": 431,
+        "false_return": 0,
+        "missed_return": 0,
+        "fully_correct": 431,
+        "correct_returns": 204
+      },
+      "6": {
+        "drafts": 79,
+        "required_returns": 47,
+        "correct_verdict": 79,
+        "false_return": 0,
+        "missed_return": 0,
+        "fully_correct": 79,
+        "correct_returns": 47
+      },
+      "7": {
+        "drafts": 154,
+        "required_returns": 75,
+        "correct_verdict": 153,
+        "false_return": 0,
+        "missed_return": 1,
+        "fully_correct": 153,
+        "correct_returns": 74
+      },
+      "8": {
+        "drafts": 168,
+        "required_returns": 90,
+        "correct_verdict": 168,
+        "false_return": 0,
+        "missed_return": 0,
+        "fully_correct": 168,
+        "correct_returns": 90
+      }
+    }
+  }
+}
