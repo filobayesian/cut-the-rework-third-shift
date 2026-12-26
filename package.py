@@ -15,6 +15,7 @@ from shift.data import load
 
 ENTRY = """
 .gitignore LICENSE NOTICE README.md WRITEUP.md run.json cost.json
+docs/.nojekyll docs/index.html
 kit.sha256 vocabulary.json model.json
 ablations.py audit.py benchmark.py compare.py example.py export.py history_check.py isolation.py
 package.py rebuild.py reproduce.py review.py review_checks.py run.py scorecard.py stress.py timing.py train.py wording_check.py
@@ -35,6 +36,8 @@ def files():
     """Only ship entry files. Keep the official input archives and all scratch files out."""
     verify_reference()
     reports = read(ROOT / "reports")
+    if (ROOT / "docs/index.html").read_bytes() != (ROOT / "reports/scorecard.html").read_bytes():
+        raise ValueError("Copy reports/scorecard.html to docs/index.html before packaging")
     audit = reports["audit"]
     model = sha256((ROOT / "model.json").read_bytes()).hexdigest()
     if any(load(ROOT / f)["model_sha256"] != model for f in ("cost.json", "reports/training.json")):

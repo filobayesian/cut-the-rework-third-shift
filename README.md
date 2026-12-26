@@ -2,9 +2,19 @@
 
 **Cut the Rework 2 · Round 2 · Filippo Gombac**
 
-One open structured model handles all eight jobs, reviews drafts and updates decisions through six months of changes. It runs locally on a CPU using the Python standard library. The [entry](submission/full/) covers all 18 Round 2 companies, including the corrected O09 file.
+One open model handles all eight jobs, reviews drafts and updates decisions through six months of changes. It scored **87.77/90** on the four public practice companies. The [entry](submission/full/) covers all 18 Round 2 companies, including the corrected O09 file. It runs locally on a CPU using the Python standard library.
 
-[Read the one-page write-up](WRITEUP.md) · [Browse the benchmarks](reports/BENCHMARKS.md) · [Inspect the scaffold](run.json) · [Verify the release](reports/audit.json)
+**[Open the interactive scorecard](https://filobayesian.github.io/cut-the-rework-third-shift/)** · [One-page write-up](WRITEUP.md) · [Benchmarks](reports/BENCHMARKS.md) · [Submission](submission/) · [Run declaration](run.json) · [Audit](reports/audit.json)
+
+## What happens when a company renames the work?
+
+In a [practice test](https://filobayesian.github.io/cut-the-rework-third-shift/#example), a checklist says “authenticate the authorisation form” and a log says “cross-check recorded permission”. My Round A model, Second Shift, missed all four versions of the consent check after the rewrite. Third Shift linked all four and kept a person responsible. It uses repeated links between checklists and logs, plus evidence from earlier approvals.
+
+[![Third Shift and Second Shift compared across eight jobs and draft review on the same rewritten practice companies](reports/preview.png)](https://filobayesian.github.io/cut-the-rework-third-shift/)
+
+In the [scorecard](https://filobayesian.github.io/cut-the-rework-third-shift/#comparison), switch **Test conditions** between **Original inputs** and **Combined rewrite**. Choose **Hold out an industry** to repeat the comparison with each industry excluded from fitting. Expand a job to see how much it contributes.
+
+[Download for offline use](https://github.com/filobayesian/cut-the-rework-third-shift/raw/refs/heads/main/docs/index.html) · [View the HTML](docs/index.html) · [Inspect the consent check](reports/example.json)
 
 ## The result
 
@@ -28,10 +38,6 @@ The biggest improvement came when the words changed and the underlying work stay
 These are public chain scores out of 90 using the official graded weights. Each row uses the same inputs for both versions. The organisers also average in job-alone companies, measure cost on their hardware and rerun leading entries on four sealed companies. Their scores are unknown.
 
 The combined rewrite changes instructions, activity and object aliases, legal wording, staffing notes, monthly messages, process names and role titles. The anonymous test assigns a different opaque token to each action and object spelling in each company, and replaces instructions with procedure numbers. The [test transformations](experiments/scenarios.py) are separate from the model. These scenarios reuse the same synthetic records, so the scores describe robustness to these particular changes.
-
-**Open [the interactive report](reports/scorecard.html) locally** in a browser. It works offline. Choose an evaluation set, wording change and context level. Switch between graded and strict scores, expand a job for its weight or inspect differences by company. The [Markdown version](reports/BENCHMARKS.md) includes all comparisons.
-
-[![Comparison on rewrites of the four practice companies, showing scores for all eight jobs and draft review](reports/preview.png)](reports/scorecard.html)
 
 ## A check the first version failed
 
@@ -128,6 +134,8 @@ The [release audit](reports/audit.json) verified 270 company folders and 3,660 f
 I verified the model fit, ran 106 tests and compared all prediction files on CPython 3.10.20, 3.11.9, 3.12.7 and 3.13.0. The published evaluator reports use 3.11.9. Use that version to reproduce the same report bytes.
 
 On a local arm64 Mac, [four alternating serial comparisons](reports/timing.json) gave median times of **153 ms per company** for Second Shift and **161 ms** for Third Shift. The separate [submission measurement](cost.json) uses up to six workers. The model uses zero language-model tokens and zero training GPU hours. Operating-simulator token counts measure a different quantity.
+
+The [published scorecard](docs/index.html) is an exact copy of the [offline report](reports/scorecard.html). After regenerating the report, copy it to `docs/index.html` before packaging. The packager checks that both files match.
 
 Third Shift is released under [Apache 2.0](LICENSE) with the included [third-party notices](NOTICE). The official archives and answer directories are excluded from the package.
 
