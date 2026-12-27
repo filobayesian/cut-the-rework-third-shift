@@ -4,15 +4,15 @@
 
 One open model handles all eight jobs, reviews drafts and updates decisions through six months of changes. It scored **87.77/90** on the four public practice companies. The [entry](submission/full/) covers all 18 Round 2 companies, including the corrected O09 file. It runs locally on a CPU using the Python standard library.
 
-**[Open the interactive scorecard](https://filobayesian.github.io/cut-the-rework-third-shift/)** · [One-page write-up](WRITEUP.md) · [Benchmarks](reports/BENCHMARKS.md) · [Submission](submission/) · [Run declaration](run.json) · [Audit](reports/audit.json)
+**[Open the interactive scorecard](https://filobayesian.github.io/cut-the-rework-third-shift/)** · [Submitted commit 072573c](https://github.com/filobayesian/cut-the-rework-third-shift/tree/072573c86470b00d6fc4778e51fa81739cb4114a) · [One-page write-up](WRITEUP.md) · [Benchmarks](reports/BENCHMARKS.md) · [Submission](submission/) · [Run declaration](run.json) · [Audit](reports/audit.json)
 
 ## What happens when a company renames the work?
 
 In a [practice test](https://filobayesian.github.io/cut-the-rework-third-shift/#example), a checklist says “authenticate the authorisation form” and a log says “cross-check recorded permission”. My Round A model, Second Shift, missed all four versions of the consent check after the rewrite. Third Shift linked all four and kept a person responsible. It uses repeated links between checklists and logs, plus evidence from earlier approvals.
 
-[![Third Shift and Second Shift compared across eight jobs and draft review on the same rewritten practice companies](reports/preview.png)](https://filobayesian.github.io/cut-the-rework-third-shift/)
+[![Scorecard showing both models before and after the rewrite, with job scores for the selected row](reports/preview.png)](https://filobayesian.github.io/cut-the-rework-third-shift/)
 
-In the [scorecard](https://filobayesian.github.io/cut-the-rework-third-shift/#comparison), switch **Test conditions** between **Original inputs** and **Combined rewrite**. Choose **Hold out an industry** to repeat the comparison with each industry excluded from fitting. Expand a job to see how much it contributes.
+Select either row in the [scorecard](https://filobayesian.github.io/cut-the-rework-third-shift/#comparison) to see its job scores. Choose **Hold out an industry** for the industry comparison or **More tests** for other wording and context changes.
 
 [Download for offline use](https://github.com/filobayesian/cut-the-rework-third-shift/raw/refs/heads/main/docs/index.html) · [View the HTML](docs/index.html) · [Inspect the consent check](reports/example.json)
 
